@@ -1,0 +1,14 @@
+{
+  "raw_input_configurations_on_compatible_orbits": 650664,
+  "compatible_target_orbits": 3056907,
+  "raw_configurations_on_target_orbits": 24447636,
+  "internal_raw_action_residual": 2.7283693651017427e-13,
+  "outside_raw_action_residual": 0.6868064323497743,
+  "full_raw_action_residual": 0.6868064323497743,
+  "new_matrix_dimension": 81360,
+  "nonzero_matrix_entries_checked": 957292,
+  "exact_integer_weighted_hermiticity": true,
+  "matrix_max_abs_difference": 0.0,
+  "original_full_residual": 0.6868064323497743,
+  "full_residual_abs_difference": 0.0
+}

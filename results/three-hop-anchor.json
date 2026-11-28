@@ -1,0 +1,63 @@
+{
+  "A2": {
+    "dimension": 12685,
+    "energy": 41.613650838024846,
+    "full_residual": 0.03457387158881834,
+    "internal_residual": 3.27527534401006e-13,
+    "hermiticity": 0.0,
+    "energy_change": 0.0,
+    "full_residual_change": 0.0
+  },
+  "A2K": {
+    "dimension": 1568,
+    "energy": 91.12357475431656,
+    "full_residual": 6.781154960943984,
+    "internal_residual": 3.801375874501801e-12,
+    "hermiticity": 0.0,
+    "energy_change": 0.0,
+    "full_residual_change": 0.0
+  },
+  "A3K": {
+    "dimension": 81360,
+    "energy": 90.65219544788553,
+    "full_residual": 0.6868064323497743,
+    "internal_residual": 2.7284867654600615e-13,
+    "hermiticity": 0.0,
+    "energy_change": 0.0,
+    "full_residual_change": 0.0
+  },
+  "checks": {
+    "A2_direct_cos_diagonal_error": 1.1368683772161603e-13,
+    "A3_fixed_digit_array": [
+      651201,
+      157,
+      157,
+      77,
+      157,
+      77,
+      77,
+      81
+    ],
+    "A2_projected_matrix_error": 5.684341886080802e-14,
+    "A2_projection_orthonormal_error": 1.1102230246251565e-16,
+    "A2_translation_eigenvalue_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "independent_full_coordinate_residuals": {
+      "A2": 0.03457387158882685,
+      "A2K": 6.781154960944427
+    },
+    "residual_differences": {
+      "A2": 8.507083926190262e-15,
+      "A2K": 4.432010314303625e-13
+    },
+    "A3K_64_independent_columns_max_error": 5.684341886080802e-14
+  }
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="455" height="126" preserveAspectRatio="xMinYMin meet" viewBox="0 0 455 126" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="455" height="126"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-126)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="98" style="font-family: sans-serif; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,196) scale(1,-1)">Plus dominant band</text>
+			<path d="M 183.135,101 L 183.605,101 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 183.135,97 L 183.135,105 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 183.605,97 L 183.605,105 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="0" y="76" style="font-family: sans-serif; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,152) scale(1,-1)">Cross allowed state</text>
+			<path d="M 194.160589,79 L 194.16073,79 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 194.160589,75 L 194.160589,83 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 194.16073,75 L 194.16073,83 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="0" y="54" style="font-family: sans-serif; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,108) scale(1,-1)">Cross nonzero line</text>
+			<path d="M 255.060322,57 L 259.631166,57 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 255.060322,53 L 255.060322,61 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 259.631166,53 L 259.631166,61 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="0" y="32" style="font-family: sans-serif; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,64) scale(1,-1)">Cross dominant band</text>
+			<path d="M 420.25,35 L 429.65,35 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 420.25,31 L 420.25,39 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 429.65,31 L 429.65,39 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 150,21 L 450.8,21 Z" style="stroke: rgb(50%,50%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="145.5" y="7" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,14) scale(1,-1)">40</text>
+			<text x="192.5" y="7" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,14) scale(1,-1)">50</text>
+			<text x="239.5" y="7" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,14) scale(1,-1)">60</text>
+			<text x="286.5" y="7" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,14) scale(1,-1)">70</text>
+			<text x="333.5" y="7" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,14) scale(1,-1)">80</text>
+			<text x="380.5" y="7" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,14) scale(1,-1)">90</text>
+			<text x="425.25" y="7" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,14) scale(1,-1)">100</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "cross": {
+    "raw_source_configurations": 137,
+    "raw_probe_targets": 2192,
+    "raw_H_targets": 32720,
+    "raw_residual_domain": 34704,
+    "exact_moments": {
+      "N_q": 21696,
+      "N_v": 2448,
+      "N_z": 9168,
+      "S2": 177413490432,
+      "SZ": -39886336,
+      "vS": 3075328,
+      "vz": -48,
+      "vq": 1120
+    }
+  },
+  "ground": {
+    "raw_source_configurations": 384,
+    "raw_probe_targets": 6144,
+    "raw_H_targets": 61568,
+    "raw_residual_domain": 67328,
+    "exact_moments": {
+      "N_q": 77824,
+      "N_v": 16000,
+      "N_z": 19840,
+      "S2": 426117062656,
+      "SZ": -91371008,
+      "vS": -38828032,
+      "vz": 8576,
+      "vq": 3584
+    }
+  }
+}

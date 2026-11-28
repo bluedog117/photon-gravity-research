@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript if you use these results."
+title: "Certified finite-volume spectrum and curvature response of the Gu–Wen N-type lattice model"
+authors:
+  - name: bluedog
+    affiliation: diuhs

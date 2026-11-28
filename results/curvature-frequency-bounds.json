@@ -1,0 +1,208 @@
+{
+  "parameters": {
+    "n_G": 3,
+    "L": [
+      2,
+      2,
+      2
+    ],
+    "tilde_U1": 1,
+    "tilde_U2": 1,
+    "tilde_J": 1,
+    "tilde_g": 1
+  },
+  "momentum": [
+    "pi",
+    "pi",
+    "pi"
+  ],
+  "additive_label": "zero",
+  "cross_symmetry_lowest": {
+    "total_energy": {
+      "exact": [
+        "455047575797533/5000000000000",
+        "910095370187739/10000000000000"
+      ],
+      "decimal": [
+        91.0095151595066,
+        91.0095370187739
+      ]
+    },
+    "frequency": {
+      "exact": [
+        "493958702072309/10000000000000",
+        "493958920814969/10000000000000"
+      ],
+      "decimal": [
+        49.3958702072309,
+        49.3958920814969
+      ]
+    },
+    "normalized_weight": {
+      "exact": [
+        "0",
+        "680373/10000000000000"
+      ],
+      "decimal": [
+        0.0,
+        6.80373e-08
+      ]
+    },
+    "second_total_energy_strict_lower": "94",
+    "if_dark_next_frequency_strictly_greater_than": "523863550477243/10000000000000",
+    "trial_ground_overlap_exactly_zero": true,
+    "trial_ground_mixed_H_overlap_exactly_zero": true
+  },
+  "cross_nonzero_band": {
+    "at_least_one_frequency": {
+      "exact": [
+        "623532627367419/10000000000000",
+        "633257730759301/10000000000000"
+      ],
+      "decimal": [
+        62.3532627367419,
+        63.3257730759301
+      ]
+    },
+    "nearest_frequency_distance_from_trial_abs_energy_upper": "4862551620947/10000000000000",
+    "normalized_weight_lower_by_window": {
+      "62,64": "972224634253/50000000000000000000",
+      "62.3,63.4": "2719822999/2500000000000000000"
+    },
+    "normalized_weight_upper_by_window": {
+      "62,64": "10673549711939/1000000000000000",
+      "62.3,63.4": "10318226588849/1000000000000000"
+    }
+  },
+  "first_visible_frequency": {
+    "cross": {
+      "exact": [
+        "493958702072309/10000000000000",
+        "633257730759301/10000000000000"
+      ],
+      "decimal": [
+        49.3958702072309,
+        63.3257730759301
+      ]
+    },
+    "plus": {
+      "exact": [
+        "134826211366643/10000000000000",
+        "471022673562063/10000000000000"
+      ],
+      "decimal": [
+        13.4826211366643,
+        47.1022673562063
+      ]
+    }
+  },
+  "normalized_weight_lower_by_window": {
+    "plus": {
+      "47.05,47.15": "9365512442681/10000000000000",
+      "47.0,47.2": "4899589318713/5000000000000"
+    },
+    "cross": {
+      "98,99": "4483195521381/5000000000000",
+      "97.5,99.5": "1910950895311/2000000000000"
+    }
+  },
+  "plus_low_selection": {
+    "lowest_three_neutral_R_frequency": [
+      "134826211366643/10000000000000",
+      "13482622550803/1000000000000"
+    ],
+    "low_three_weight_upper": "88069/100000000000",
+    "fourth_through_sixth_both_weights_exact": 0,
+    "plus_low_singlet_weight_exact": 0,
+    "plus_doublet_nonzero_proven": false,
+    "if_low_doublet_dark_next_frequency_strictly_greater_than": "208863550477243/10000000000000"
+  },
+  "witnesses": {
+    "edge6": {
+      "channel": "cross",
+      "dimension": 80187,
+      "full_action_target_orbits": 4272123,
+      "rayleigh_exact": "35815032266581718651385/393530540202546563704",
+      "residual_squared_exact": "1265438153514888791492517269278408371/19358285759013514652523018848537316274952",
+      "rayleigh": 91.00953701877381,
+      "residual_upper": 0.0080851301256,
+      "normalized_ground_trial_overlap_squared_exact": "0",
+      "Bv_norm_squared_exact": "196765226869384647581/393530540202546563704",
+      "actual_normalized_overlap_lower": "0",
+      "filter_center_absolute": "13264321112492688074601842760993726743/94447323757079776420180000000000000",
+      "normalized_filtered_overlap_lower": "0",
+      "normalized_filtered_overlap_upper": "79121103013/1250000000000000",
+      "filtered_source_norm_upper": "730651552202693/10000000000000000"
+    },
+    "faint7": {
+      "channel": "cross",
+      "dimension": 180147,
+      "full_action_target_orbits": 8911685,
+      "rayleigh_exact": "61658264406974690228055/590295810332353865446",
+      "residual_squared_exact": "3762747382617369031285749602637828477/1393796574783721154122457017587591491115664",
+      "rayleigh": 104.45316285111235,
+      "residual_upper": 0.0016430577745,
+      "normalized_ground_trial_overlap_squared_exact": "247461818911076535023186619410028100/1393796487772689574706608616201006681977507",
+      "Bv_norm_squared_exact": "1992299137959718828581/2361183241329415461784",
+      "actual_normalized_overlap_lower": "847809306821/2500000000000000",
+      "filter_center_absolute": "13264321112492688074601842760993726743/94447323757079776420180000000000000",
+      "normalized_filtered_overlap_lower": "3391135097449/10000000000000000",
+      "normalized_filtered_overlap_upper": "5036529364821/10000000000000000",
+      "filtered_source_norm_upper": "12544879523707/125000000000000"
+    },
+    "brightplus5": {
+      "channel": "plus",
+      "dimension": 30171,
+      "full_action_target_orbits": 1681582,
+      "rayleigh_exact": "13092103285946102912007/147573952585427513944",
+      "residual_squared_exact": "38167211934186889108016753892259565319/348449143706976128435643959338437030962176",
+      "rayleigh": 88.71554265897537,
+      "residual_upper": 0.010465874374,
+      "normalized_ground_trial_overlap_squared_exact": "696048204122429855978871755210643342865201/696898283909759760170449171997821519682296",
+      "Bv_norm_squared_exact": "7301428933731037117141/4722366482733680446208",
+      "actual_normalized_overlap_lower": "9993768997493433/10000000000000000",
+      "at_least_one_frequency": {
+        "exact": [
+          "117728563267427/2500000000000",
+          "7361307831473/156250000000"
+        ],
+        "decimal": [
+          47.0914253069708,
+          47.1123701214272
+        ]
+      },
+      "first_visible_frequency_upper_cantelli": "471022673562063/10000000000000"
+    },
+    "packet3": {
+      "channel": "cross",
+      "dimension": 10136,
+      "full_action_target_orbits": 573992,
+      "rayleigh_exact": "2757036834155132225591/19676527012179991161",
+      "residual_squared_exact": "192547544655859718310202804795795601699/15486628610441954001068315147281525116840",
+      "rayleigh": 140.11806211779626,
+      "residual_upper": 0.1115040265787,
+      "normalized_ground_trial_overlap_squared_exact": "17035546660137302919204137413549708604161/17207364047539715096546037989163413166935",
+      "Bv_norm_squared_exact": "1158350460014626379677/590295810365399734830",
+      "actual_normalized_overlap_lower": "9949669316066051/10000000000000000",
+      "at_least_one_frequency": {
+        "exact": [
+          "196784698185333/2000000000000",
+          "493082426266867/5000000000000"
+        ],
+        "decimal": [
+          98.3923490926665,
+          98.6164852533734
+        ]
+      },
+      "first_visible_frequency_upper_cantelli": "985156468292211/10000000000000"
+    }
+  },
+  "round": 60,
+  "record_date": "2026-11-26",
+  "zero_seed_A3": {
+    "dimension": 81360,
+    "energy": 90.65219544788553,
+    "full_residual": 0.6868064323497743,
+    "raw_configurations": 651201
+  }
+}

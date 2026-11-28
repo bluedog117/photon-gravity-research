@@ -1,0 +1,15 @@
+name: Reproduction discrepancy
+description: Report a result that differs from the published records
+body:
+  - type: textarea
+    attributes:
+      label: Command and environment
+      description: Include archive version, Python, compiler and platform.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and observed result
+      description: Include the record name, values and relevant error messages.
+    validations:
+      required: true

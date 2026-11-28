@@ -1,0 +1,55 @@
+{
+  "round61": {
+    "original_A3_recomputed": {
+      "A2": {
+        "dimension": 12685,
+        "energy": 41.613650838024846,
+        "full_residual": 0.03457387158881834
+      },
+      "A2K": {
+        "dimension": 1568,
+        "energy": 91.12357475431656,
+        "full_residual": 6.781154960943984
+      },
+      "A3K": {
+        "dimension": 81360,
+        "energy": 90.65219544788553,
+        "full_residual": 0.6868064323497743
+      }
+    },
+    "model_checks": {
+      "nvar": 48,
+      "ntransitions": 160,
+      "constant": 42.0,
+      "transition_rank_mod3": 35,
+      "scalar_vector_commutator_mod3_max": 0,
+      "inverse_pair_errors": 0,
+      "translation_term_errors": 0,
+      "clock_weyl_error": 5.4672143489065705e-16,
+      "trig_fourier_error_max": 1.7290537830086532e-13
+    },
+    "raw_both_directions_exact": true,
+    "parent_certificates_recomputed": true,
+    "dual_regeneration_matches": {},
+    "full_one_hop_expansion_recomputed": true,
+    "scientific_records": 8,
+    "release_manifest_files_checked": 25
+  },
+  "round61_records_byte_identical": [
+    "a3-raw-action.json",
+    "dual-moments.json",
+    "finite-bases.json",
+    "perturbation.json",
+    "raw-check.json",
+    "results.json",
+    "shortest-words.json",
+    "symmetries.json"
+  ],
+  "round52_a3": {
+    "dimension": 81360,
+    "energy_rayleigh": 90.65219544788553,
+    "hermiticity_max_error": 0.0
+  },
+  "round52_full_residual": 0.6868064323497743,
+  "round52_independent_verifier_passed": true
+}
