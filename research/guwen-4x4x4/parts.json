@@ -1,0 +1,189 @@
+[
+  {
+    "path": "guwen64/records/b1500000-witness.npz",
+    "sha256": "ac99dcdf55cf4ee4a34f6146730a0fcde01a09220f438cab78877a9671c2aa34",
+    "size": 16917992,
+    "parts": [
+      "guwen64/records/b1500000-witness.npz.part-000",
+      "guwen64/records/b1500000-witness.npz.part-001",
+      "guwen64/records/b1500000-witness.npz.part-002",
+      "guwen64/records/b1500000-witness.npz.part-003",
+      "guwen64/records/b1500000-witness.npz.part-004",
+      "guwen64/records/b1500000-witness.npz.part-005"
+    ]
+  },
+  {
+    "path": "guwen64/records/b300000-witness.npz",
+    "sha256": "d584aebb2f07462afca6f06872e7aa3daa280fd2a58c500e62999cd59d68b933",
+    "size": 7503871,
+    "parts": [
+      "guwen64/records/b300000-witness.npz.part-000",
+      "guwen64/records/b300000-witness.npz.part-001",
+      "guwen64/records/b300000-witness.npz.part-002"
+    ]
+  },
+  {
+    "path": "guwen64/records/cross-damped.npz",
+    "sha256": "fa45c2da11220d7a9c014ca432dfbe4c2dbbcc85ae444cf162299fe56ca10f67",
+    "size": 13845009,
+    "parts": [
+      "guwen64/records/cross-damped.npz.part-000",
+      "guwen64/records/cross-damped.npz.part-001",
+      "guwen64/records/cross-damped.npz.part-002",
+      "guwen64/records/cross-damped.npz.part-003",
+      "guwen64/records/cross-damped.npz.part-004"
+    ]
+  },
+  {
+    "path": "guwen65/records/third.npz",
+    "sha256": "50d62c1194022104bc1c4129fdc5c954259478324a30335a994fbef9e873eca9",
+    "size": 64291773,
+    "parts": [
+      "guwen65/records/third.npz.part-000",
+      "guwen65/records/third.npz.part-001",
+      "guwen65/records/third.npz.part-002",
+      "guwen65/records/third.npz.part-003",
+      "guwen65/records/third.npz.part-004",
+      "guwen65/records/third.npz.part-005",
+      "guwen65/records/third.npz.part-006",
+      "guwen65/records/third.npz.part-007",
+      "guwen65/records/third.npz.part-008",
+      "guwen65/records/third.npz.part-009",
+      "guwen65/records/third.npz.part-010",
+      "guwen65/records/third.npz.part-011",
+      "guwen65/records/third.npz.part-012",
+      "guwen65/records/third.npz.part-013",
+      "guwen65/records/third.npz.part-014",
+      "guwen65/records/third.npz.part-015",
+      "guwen65/records/third.npz.part-016",
+      "guwen65/records/third.npz.part-017",
+      "guwen65/records/third.npz.part-018",
+      "guwen65/records/third.npz.part-019",
+      "guwen65/records/third.npz.part-020"
+    ]
+  },
+  {
+    "path": "guwen66/records/increments.npz",
+    "sha256": "8fa8e3c24d81ca2a8295ed34006f1f4a141061e1b85d7d7a7993823f446aeb5c",
+    "size": 11333301,
+    "parts": [
+      "guwen66/records/increments.npz.part-000",
+      "guwen66/records/increments.npz.part-001",
+      "guwen66/records/increments.npz.part-002",
+      "guwen66/records/increments.npz.part-003"
+    ]
+  },
+  {
+    "path": "guwen67/records/basis.npz",
+    "sha256": "eaaa8f5e9cdb09c4eb92deefe0365eefa39c2ff03d69b1770cf4db7cbb960f18",
+    "size": 48683947,
+    "parts": [
+      "guwen67/records/basis.npz.part-000",
+      "guwen67/records/basis.npz.part-001",
+      "guwen67/records/basis.npz.part-002",
+      "guwen67/records/basis.npz.part-003",
+      "guwen67/records/basis.npz.part-004",
+      "guwen67/records/basis.npz.part-005",
+      "guwen67/records/basis.npz.part-006",
+      "guwen67/records/basis.npz.part-007",
+      "guwen67/records/basis.npz.part-008",
+      "guwen67/records/basis.npz.part-009",
+      "guwen67/records/basis.npz.part-010",
+      "guwen67/records/basis.npz.part-011",
+      "guwen67/records/basis.npz.part-012",
+      "guwen67/records/basis.npz.part-013",
+      "guwen67/records/basis.npz.part-014",
+      "guwen67/records/basis.npz.part-015"
+    ]
+  },
+  {
+    "path": "guwen67/records/increments.npz",
+    "sha256": "85af42ebecd6229491127a0676779f9f06374dfbb0b63d0d6588be92cdabb360",
+    "size": 9866403,
+    "parts": [
+      "guwen67/records/increments.npz.part-000",
+      "guwen67/records/increments.npz.part-001",
+      "guwen67/records/increments.npz.part-002",
+      "guwen67/records/increments.npz.part-003"
+    ]
+  },
+  {
+    "path": "guwen68/records/added.npz",
+    "sha256": "4eb5ad15d343391391de754ccfe9a1991f73145b58ad8f16955f96c4e227fce2",
+    "size": 63955971,
+    "parts": [
+      "guwen68/records/added.npz.part-000",
+      "guwen68/records/added.npz.part-001",
+      "guwen68/records/added.npz.part-002",
+      "guwen68/records/added.npz.part-003",
+      "guwen68/records/added.npz.part-004",
+      "guwen68/records/added.npz.part-005",
+      "guwen68/records/added.npz.part-006",
+      "guwen68/records/added.npz.part-007",
+      "guwen68/records/added.npz.part-008",
+      "guwen68/records/added.npz.part-009",
+      "guwen68/records/added.npz.part-010",
+      "guwen68/records/added.npz.part-011",
+      "guwen68/records/added.npz.part-012",
+      "guwen68/records/added.npz.part-013",
+      "guwen68/records/added.npz.part-014",
+      "guwen68/records/added.npz.part-015",
+      "guwen68/records/added.npz.part-016",
+      "guwen68/records/added.npz.part-017",
+      "guwen68/records/added.npz.part-018",
+      "guwen68/records/added.npz.part-019",
+      "guwen68/records/added.npz.part-020"
+    ]
+  },
+  {
+    "path": "guwen68/records/increments.npz",
+    "sha256": "88c228293ee039170ecfa5bc0571b39e75613b4fdf8ce25eb0458cef93bd58fd",
+    "size": 25118905,
+    "parts": [
+      "guwen68/records/increments.npz.part-000",
+      "guwen68/records/increments.npz.part-001",
+      "guwen68/records/increments.npz.part-002",
+      "guwen68/records/increments.npz.part-003",
+      "guwen68/records/increments.npz.part-004",
+      "guwen68/records/increments.npz.part-005",
+      "guwen68/records/increments.npz.part-006",
+      "guwen68/records/increments.npz.part-007"
+    ]
+  },
+  {
+    "path": "guwen68/records/ranking.npz",
+    "sha256": "88354daf31268554887f48be0377a1fd1301440e93bfa40d636ba29ca92b7f4c",
+    "size": 14954128,
+    "parts": [
+      "guwen68/records/ranking.npz.part-000",
+      "guwen68/records/ranking.npz.part-001",
+      "guwen68/records/ranking.npz.part-002",
+      "guwen68/records/ranking.npz.part-003",
+      "guwen68/records/ranking.npz.part-004"
+    ]
+  },
+  {
+    "path": "guwen69/records/basis.npz",
+    "sha256": "88adc68ffca3f27b5ed2235205beec8035479c3274f07b0f3155442a1f358d61",
+    "size": 13611456,
+    "parts": [
+      "guwen69/records/basis.npz.part-000",
+      "guwen69/records/basis.npz.part-001",
+      "guwen69/records/basis.npz.part-002",
+      "guwen69/records/basis.npz.part-003",
+      "guwen69/records/basis.npz.part-004"
+    ]
+  },
+  {
+    "path": "guwen69/records/ranking.npz",
+    "sha256": "5b39b6ad527fb0d23c4e4861a6d033a40f0ba3c746ffe6eeb2b6864d7d16329a",
+    "size": 14851904,
+    "parts": [
+      "guwen69/records/ranking.npz.part-000",
+      "guwen69/records/ranking.npz.part-001",
+      "guwen69/records/ranking.npz.part-002",
+      "guwen69/records/ranking.npz.part-003",
+      "guwen69/records/ranking.npz.part-004"
+    ]
+  }
+]

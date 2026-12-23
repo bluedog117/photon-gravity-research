@@ -2,3 +2,17 @@ __pycache__/
 .venv/
 .DS_Store
 /replay/
+
+# Reconstructed Gu-Wen numerical archives
+/research/guwen-4x4x4/guwen64/records/b1500000-witness.npz
+/research/guwen-4x4x4/guwen64/records/b300000-witness.npz
+/research/guwen-4x4x4/guwen64/records/cross-damped.npz
+/research/guwen-4x4x4/guwen65/records/third.npz
+/research/guwen-4x4x4/guwen66/records/increments.npz
+/research/guwen-4x4x4/guwen67/records/basis.npz
+/research/guwen-4x4x4/guwen67/records/increments.npz
+/research/guwen-4x4x4/guwen68/records/added.npz
+/research/guwen-4x4x4/guwen68/records/increments.npz
+/research/guwen-4x4x4/guwen68/records/ranking.npz
+/research/guwen-4x4x4/guwen69/records/basis.npz
+/research/guwen-4x4x4/guwen69/records/ranking.npz

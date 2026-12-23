@@ -9,6 +9,10 @@ Reproducible spectral and curvature-response calculations for the compact N-type
 - [File checksums](SHA256SUMS.txt)
 - [Release review checklist](RELEASE-REVIEW.md)
 
+## 4 × 4 × 4 follow-up
+
+The [round-62–69 study](research/guwen-4x4x4/README.md) extends the model to a periodic 4 × 4 × 4 lattice. The round-69 cross-polarization full residual is 0.111995331041, above the target of 0.1. The source, integer witnesses and verification records are included. Follow the study guide to reassemble the numerical archives before verification.
+
 ## Documentation
 
 - [Reproducibility guide](docs/REPRODUCIBILITY.md)

@@ -32,7 +32,13 @@ The reference and plus-polarization residuals from round 65 are 0.073111128 and 
 - [Final integer moments and exact residual](guwen69/records/final.json)
 - [Independent physical-basis checks](guwen69/records/checks.json)
 
-Run the quick verification from the repository root using Python 3.12 and a little-endian system.
+Large numerical archives are stored in checked parts. From the repository root, run the assembler once before verification or replay. It reconstructs the original files and verifies their SHA-256 hashes.
+
+~~~sh
+python3.12 research/guwen-4x4x4/assemble.py
+~~~
+
+Run the quick verification using Python 3.12 and a little-endian system.
 
 ~~~sh
 python3.12 -m venv .venv
