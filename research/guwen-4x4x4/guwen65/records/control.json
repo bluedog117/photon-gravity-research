@@ -1,0 +1,40 @@
+{
+  "previous": {
+    "tags": [
+      "ground",
+      "plus",
+      "cross"
+    ],
+    "fourth_squared_action": [
+      "432820619438711510744017920",
+      "578960569921857714581632128",
+      "23785872111477042111972030672"
+    ],
+    "directed_orbit_edges": 76399224,
+    "raw_edges": 4889550336,
+    "raw_targets": 3817652928,
+    "target_orbits": 59652432,
+    "nonfree_target_orbits": 3169,
+    "fingerprint_split_groups": 3180,
+    "direct_pull_checks": 384
+  },
+  "wide_index": {
+    "tags": [
+      "ground",
+      "plus",
+      "cross"
+    ],
+    "fourth_squared_action": [
+      "432820619438711510744017920",
+      "578960569921857714581632128",
+      "23785872111477042111972030672"
+    ],
+    "directed_orbit_edges": 76399224,
+    "raw_edges": 4889550336,
+    "raw_targets": 3817652928,
+    "target_orbits": 59652432,
+    "nonfree_target_orbits": 3169,
+    "fingerprint_split_groups": 6421,
+    "direct_pull_checks": 384
+  }
+}

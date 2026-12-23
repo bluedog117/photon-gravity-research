@@ -1,0 +1,58 @@
+[
+  {
+    "dimension": 2,
+    "pcg_steps": 0,
+    "energy": 440.8661069418395,
+    "eta": 0.1314001732601788,
+    "gradient_norm_16": 4472.678279413531,
+    "hermitian_error": 0.0
+  },
+  {
+    "dimension": 3,
+    "pcg_steps": 0,
+    "energy": 440.86625185452175,
+    "eta": 0.12233325209004065,
+    "gradient_norm_16": 71.0215113674992,
+    "hermitian_error": 1.3325392875813135e-17
+  },
+  {
+    "dimension": 4,
+    "pcg_steps": 0,
+    "energy": 440.86622844845147,
+    "eta": 0.12226654098835091,
+    "gradient_norm_16": 16.850213284053748,
+    "hermitian_error": 3.9761672873617127e-17
+  },
+  {
+    "dimension": 5,
+    "pcg_steps": 59,
+    "energy": 440.86624698029095,
+    "eta": 0.12226578001060934,
+    "gradient_norm_16": 1.3904745008289134,
+    "hermitian_error": 3.507533952967346e-17
+  },
+  {
+    "dimension": 6,
+    "pcg_steps": 57,
+    "energy": 440.86624771689964,
+    "eta": 0.122265774389401,
+    "gradient_norm_16": 0.09672190585473911,
+    "hermitian_error": 1.475432635272809e-16
+  },
+  {
+    "dimension": 7,
+    "pcg_steps": 58,
+    "energy": 440.86624750062526,
+    "eta": 0.12226577435633959,
+    "gradient_norm_16": 0.0038601614601738807,
+    "hermitian_error": 1.3147977244268316e-15
+  },
+  {
+    "dimension": 8,
+    "pcg_steps": 58,
+    "energy": 440.86624750379485,
+    "eta": 0.12226577435629776,
+    "gradient_norm_16": 7.09196243845405e-05,
+    "hermitian_error": 5.071581104952679e-16
+  }
+]

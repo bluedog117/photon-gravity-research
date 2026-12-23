@@ -1,0 +1,14 @@
+{
+  "files": {
+    "basis.bin": "1d5ef32476e7ae9ece40085d1d54d5174f442a76b96b31d42d6148bfe74153e2",
+    "t4.bin": "82e9ee28ad83698446a50732cb8a29ec3a64001746056a69fbdb8174f0a14b34",
+    "offset.bin": "f0be41ea74c9d1e69a6a7bf938206ef71e66c5fd4549d71daee6fe728f19e98b",
+    "local.bin": "db284f4c7df1ebb91feaa0ee21523749e97321cc3dba2ba0faf147789f8142e7",
+    "add3map.bin": "3a4b2596e59b2fd7af7bf1f31c925529d478d177b127e0d23f97baa531bb9da1",
+    "pads.bin": "2733476ea90c505e4e66fb6e03bd7c038d790d2b23876e68105d6cc31459efd2",
+    "single.bin": "41f518bd0aa8513e3fc963e88b625e9e6de26ac6e68db6d10c2218f4fd7c2442",
+    "rows.bin": "317bcd474b757ecf660af886c543d04d8211af29aa472ced48cb0366cb758634"
+  },
+  "basis_rows": 447768,
+  "columns": 19
+}

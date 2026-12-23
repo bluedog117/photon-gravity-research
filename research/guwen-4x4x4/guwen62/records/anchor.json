@@ -1,0 +1,285 @@
+{
+  "reference": {
+    "parameters": {
+      "n_G": 3,
+      "L": [
+        2,
+        2,
+        2
+      ],
+      "U1": 1,
+      "U2": 1,
+      "J": 1,
+      "g": 1,
+      "K": [
+        "pi",
+        "pi",
+        "pi"
+      ]
+    },
+    "parameter_convention": "All coupling symbols denote the tilde couplings in the compact lattice Hamiltonian.",
+    "numerical_note": "Full-space squared norms use compensated summation. Double precision; no rigorous interval certificate.",
+    "environment": {
+      "python": "3.12.13",
+      "numpy": "2.4.6",
+      "scipy": "1.18.1",
+      "platform": "macOS-26.5-arm64-arm-64bit"
+    },
+    "model_checks": {
+      "nvar": 48,
+      "ntransitions": 160,
+      "constant": 42.0,
+      "transition_rank_mod3": 35,
+      "scalar_vector_commutator_mod3_max": 0,
+      "inverse_pair_errors": 0,
+      "translation_term_errors": 0,
+      "clock_weyl_error": 5.4672143489065705e-16,
+      "trig_fourier_error_max": 1.7290537830086532e-13
+    },
+    "runs": {
+      "A2": {
+        "dimension": 12685,
+        "nnz": 104365,
+        "hermiticity_max_error": 0.0,
+        "energies": [
+          41.61365083802465
+        ],
+        "solver_residuals": [
+          2.973729851677208e-13
+        ],
+        "energy_rayleigh": 41.613650838024846,
+        "normalization_error": 4.440892098500626e-16,
+        "seed": 52001,
+        "tol": 1e-12,
+        "solver": "scipy.sparse.linalg.eigsh(which=SA)",
+        "elapsed_seconds": 0.043207624927163124,
+        "basis_sha256": "40851e4747f434addc274cb0c5cee7b0d7a900e53e2ec590fc0b15d6ef2df5bc",
+        "vector_sha256": "134a3661130944c06103aea4d8dc8d1b8904f3916c270b11b771f2d78292e09d",
+        "full_action": {
+          "energy": 41.613650838024846,
+          "residual": 0.03457387158881834,
+          "internal_residual": 3.27527534401006e-13,
+          "external_residual": 0.03457387158881834,
+          "targets_inside": 12685,
+          "targets_outside": 638516,
+          "nonzero_targets": 651201,
+          "max_residual_amplitude": 0.0010032589196273538,
+          "accumulator_bytes": 8
+        }
+      },
+      "A2K": {
+        "dimension": 1568,
+        "nnz": 12416,
+        "hermiticity_max_error": 0.0,
+        "energies": [
+          91.12357475431654
+        ],
+        "solver_residuals": [
+          3.80117305415714e-12
+        ],
+        "energy_rayleigh": 91.12357475431656,
+        "normalization_error": 6.661338147750939e-16,
+        "seed": 52001,
+        "tol": 1e-12,
+        "solver": "scipy.sparse.linalg.eigsh(which=SA)",
+        "elapsed_seconds": 0.007913125213235617,
+        "basis_sha256": "6e5b80db63b175d95d00cd0835f09f00016ad34ad67afad197705ca40d7610a2",
+        "vector_sha256": "3f1fcea55556f0f8a01445da925b0426d82450d630cd24d7785af92ef6bd8a9f",
+        "full_action": {
+          "energy": 91.12357475431656,
+          "residual": 6.781154960943984,
+          "internal_residual": 3.801375874501801e-12,
+          "external_residual": 6.781154960943984,
+          "targets_inside": 1568,
+          "targets_outside": 79792,
+          "nonzero_targets": 81360,
+          "max_residual_amplitude": 0.7089118856057264,
+          "accumulator_bytes": 8
+        },
+        "projection": {
+          "dimension": 1568,
+          "raw_configurations": 12685,
+          "fixed": [
+            12685,
+            97,
+            97,
+            77,
+            97,
+            77,
+            77,
+            81
+          ],
+          "translation_closure_errors": 0,
+          "orbits_by_size": {
+            "1": 1,
+            "2": 6,
+            "4": 140,
+            "8": 1514
+          },
+          "rejected_orbits_by_size": {
+            "1": 1,
+            "2": 6,
+            "4": 86
+          }
+        }
+      },
+      "A3K": {
+        "dimension": 81360,
+        "nnz": 957292,
+        "hermiticity_max_error": 0.0,
+        "energies": [
+          90.65219544788543
+        ],
+        "solver_residuals": [
+          2.4875700384726865e-13
+        ],
+        "energy_rayleigh": 90.65219544788553,
+        "normalization_error": 1.3322676295501878e-15,
+        "seed": 52001,
+        "tol": 1e-12,
+        "solver": "scipy.sparse.linalg.eigsh(which=SA)",
+        "elapsed_seconds": 0.4959567501209676,
+        "basis_sha256": "122b9b7e1a499a047184927700ce268ae58078764b4532c3750c6aa898e86240",
+        "vector_sha256": "e03343c1cccda29d20a503c7f111ca7a72b35767ccd05d64c4bf5d927c1ddc5b",
+        "full_action": {
+          "energy": 90.65219544788553,
+          "residual": 0.6868064323497743,
+          "internal_residual": 2.7284867654600615e-13,
+          "external_residual": 0.6868064323497743,
+          "targets_inside": 81360,
+          "targets_outside": 2975547,
+          "nonzero_targets": 3056907,
+          "max_residual_amplitude": 0.018231478823018878,
+          "accumulator_bytes": 8
+        },
+        "projection": {
+          "dimension": 81360,
+          "raw_configurations": 651201,
+          "fixed": [
+            651201,
+            157,
+            157,
+            77,
+            157,
+            77,
+            77,
+            81
+          ],
+          "translation_closure_errors": 0,
+          "orbits_by_size": {
+            "1": 1,
+            "2": 6,
+            "4": 185,
+            "8": 81306
+          },
+          "rejected_orbits_by_size": {
+            "1": 1,
+            "2": 6,
+            "4": 131
+          }
+        }
+      }
+    },
+    "restart_check": {
+      "seed": 52002,
+      "tol": 2e-13,
+      "ncv": 64,
+      "energies": [
+        90.65219544788539
+      ],
+      "residuals": [
+        2.8125420748315973e-13
+      ],
+      "lowest_energy_difference": 1.4210854715202004e-13,
+      "vector_overlap_abs": 0.9045853338371779
+    },
+    "low_spectrum_check": {
+      "energies": [
+        90.65219544788502,
+        90.65219544788526,
+        90.65219544788569,
+        91.02566761646437,
+        91.0256676164644,
+        91.02566761646457
+      ],
+      "residuals": [
+        5.526056419802118e-13,
+        2.7364520106185343e-13,
+        5.182045702854438e-13,
+        2.7695617302657377e-13,
+        2.7116892893281364e-13,
+        2.9882083514930326e-13
+      ],
+      "seed": 52004,
+      "ncv": 96,
+      "tol": 1e-11,
+      "lowest_three_energy_spread": 6.679101716144942e-13
+    },
+    "lowest_triplet_residual_check": {
+      "common_energy": 90.65219544788553,
+      "gram": [
+        [
+          0.4717030755170229,
+          3.9016493356251065e-16,
+          2.799470863987771e-15
+        ],
+        [
+          3.9016493356251065e-16,
+          0.47170307551702495,
+          -3.067344797177428e-16
+        ],
+        [
+          2.799470863987771e-15,
+          -3.067344797177428e-16,
+          0.4717030755170243
+        ]
+      ],
+      "target_orbits": 3056907,
+      "residual_range_in_returned_triplet": [
+        0.6868064323497711,
+        0.6868064323497742,
+        0.6868064323497753
+      ]
+    },
+    "source_sha256": {
+      "model.py": "926c2493316298bf988af6075257a903d2f71b1f680ca57c6b1718abb610f6e9",
+      "engine.cpp": "0c8d5fff0191bd975209f2c52a566c3a2776e0a40739b12f6d7a8d7ef3dd675c",
+      "run.py": "3540f8511b4b7aa647577fb6a3833b825d485aa57b43d3c0a0933eadf86ecbe6",
+      "verify.py": "b3fd3dd033f43421ff89317e66c140c809dd969adf57e355bdc5af4f632fb7db"
+    }
+  },
+  "independent_check": {
+    "A2_direct_cos_diagonal_error": 1.1368683772161603e-13,
+    "A3_fixed_digit_array": [
+      651201,
+      157,
+      157,
+      77,
+      157,
+      77,
+      77,
+      81
+    ],
+    "A2_projected_matrix_error": 5.684341886080802e-14,
+    "A2_projection_orthonormal_error": 1.1102230246251565e-16,
+    "A2_translation_eigenvalue_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "independent_full_coordinate_residuals": {
+      "A2": 0.03457387158882685,
+      "A2K": 6.781154960944427
+    },
+    "residual_differences": {
+      "A2": 8.507083926190262e-15,
+      "A2K": 4.432010314303625e-13
+    },
+    "A3K_64_independent_columns_max_error": 5.684341886080802e-14
+  }
+}

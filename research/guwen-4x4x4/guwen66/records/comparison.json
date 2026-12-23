@@ -1,0 +1,20 @@
+{
+  "parent_round": 65,
+  "main_threads": 6,
+  "repeat_threads": 5,
+  "main_bucket_seed": 6602,
+  "repeat_bucket_seed": 6617,
+  "archived_wave_exact_moments_matched": true,
+  "hash_splits": [
+    410459,
+    411301
+  ],
+  "independent_solutions_differing_entries": 8,
+  "max_integer_difference": 1,
+  "absolute_eta_difference": 5.551115123125783e-17,
+  "shared_inputs": [
+    "round65 moments and vectors",
+    "inner and fourth-shell basis",
+    "old-wave first and second action"
+  ]
+}

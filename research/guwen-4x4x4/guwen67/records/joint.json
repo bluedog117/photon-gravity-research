@@ -1,0 +1,88 @@
+{
+  "energy": 440.86624750379485,
+  "energy_exact": "591069087639642442407173248833/1340699341322460209676973360",
+  "full_residual": 0.1222657743562988,
+  "full_residual_squared_exact": "53740610183218562660976440401646712626378779759912947/3594949447644957324658521200156058287528714820299379200",
+  "moments": {
+    "norm": "1340699341322460209676973360",
+    "first16": "9457105402234279078514771981328",
+    "second256": "66709102265647983062656450229636280"
+  },
+  "components": {
+    "through_third": 0.08891133891093386,
+    "fourth": 0.0832157181327637,
+    "fifth": 0.010901268167459066
+  },
+  "squared_fractions": {
+    "through_third": 0.528815888344798,
+    "fourth": 0.4632345306148282,
+    "fifth": 0.007949581040373768
+  },
+  "energy_above_reference": 107.67419233922725,
+  "decrease_vs_round66": 0.06951599236673789,
+  "stage": "joint",
+  "delta": {
+    "norm": "641986269106224337349492",
+    "mixed_first": "25476568508312050033856456",
+    "own_first": "2555872619021856910303600",
+    "mixed_low_second": "-368085892333261137962003060",
+    "mixed_fourth_second": "-3710155796047082568561974904",
+    "own_low_second": "379962817542933112308228912",
+    "own_fourth_second": "3650003582230865806391687912",
+    "own_fifth_second": "40787342320778064269312904",
+    "shift": 7054,
+    "overlap": "-546544611905762098030346",
+    "norm_low": "641809401963085925674554",
+    "mixed_first_low": "25773936902137860844518464",
+    "own_first_low": "2271193792457471481596196"
+  },
+  "diagonal_only_fifth_moment": "16441128119446612751429712",
+  "integer_sha256": "25b27f3c2ac80cf57c466466715398db312d536bdebda56cda8db031cc401621",
+  "changed_coefficients": 2228186,
+  "largest_amplitude": 437253440599,
+  "largest_fourth": 303656946,
+  "basis_sha256": "5c77667e2506ef274490773069bcad0e6a55633e5a525deea1776fcb80dea702",
+  "graph": {
+    "reduced_targets": [
+      899600,
+      11098287,
+      1922299026
+    ],
+    "raw_targets": [
+      13131785,
+      170950756,
+      30513635104
+    ],
+    "physical_configurations": 33956742,
+    "weighted_hermitian_entries": 18658736,
+    "fifth_edges": 2810781866,
+    "fifth_high_bit_edges": 685054209,
+    "packed_entries": 1457814463,
+    "near_row_checks": 768,
+    "fifth_row_checks": 384,
+    "fingerprint_checks": 10752,
+    "high_bit_checks": 2560,
+    "nonfree_fifth": 30143593,
+    "fingerprint_splits_fifth": 199902229
+  },
+  "core": 21,
+  "third": 11669,
+  "count_fourth": 2216496,
+  "dimension": 2228186,
+  "extra_raw_per_center": 33806362,
+  "fourth_mass_vs_round65": 0.614633836662344,
+  "projected_momenta_in_pi": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0.5
+    ]
+  ],
+  "absolute_eta_error": 1.0408340855860843e-15,
+  "absolute_energy_error": 0.0
+}

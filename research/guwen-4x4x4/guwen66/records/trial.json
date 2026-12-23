@@ -1,0 +1,66 @@
+{
+  "stage": "trial",
+  "energy": 440.86373746689054,
+  "energy_exact": "73908080111877427547645510985/167643817875649212293581021",
+  "full_residual": 0.14899332961511885,
+  "full_residual_squared_exact": "39929025478591906341961727223227477616331199070836475/1798684779003125911720962362160847198707246073049756224",
+  "decrease_vs_round65": 0.0897799800259359,
+  "components": {
+    "through_third": 0.09530299204032769,
+    "fourth": 0.11423442071441016,
+    "fifth": 0.008176130013877339
+  },
+  "energy_above_round65_reference": 107.67168230232296,
+  "moments": {
+    "norm": "1341150543005193698348648168",
+    "first16": "9460234254320310726098625406080",
+    "second256": "66730795312438917172429676514828000"
+  },
+  "delta": {
+    "norm": "98728028188812963608",
+    "mixed_first": "-396986220172340644088928",
+    "own_first": "1074825616453018770814320",
+    "mixed_low_second": "-2774222402874826339659319200",
+    "mixed_fourth_second": "-4404004116384093404633625240",
+    "own_low_second": "13975456523234431665548376",
+    "own_fourth_second": "11791664682691333279881345048",
+    "own_fifth_second": "22951605619671196633353072",
+    "shift": 0,
+    "overlap": "0",
+    "norm_low": "0",
+    "mixed_first_low": "0",
+    "own_first_low": "0"
+  },
+  "count_classes": 11422,
+  "count_core": 0,
+  "count_third": 0,
+  "count_fourth": 11422,
+  "count_new_configs_per_center": 169984,
+  "count_varied_per_center": 169984,
+  "nonzero_increment": 11422,
+  "max_integer_increment": 111314002,
+  "fourth_mass_selected": 0.27265230678515384,
+  "graph": {
+    "reduced_targets": [
+      21576,
+      56969,
+      11232860
+    ],
+    "raw_targets": [
+      331504,
+      882392,
+      177391008
+    ],
+    "direct_checks": 576,
+    "weighted_hermitian_entries": 37396,
+    "nonfree_targets": 292151,
+    "hash_split_count": 956
+  },
+  "coefficient_hash": "07b422269f8ac0bacfe97d81e5f44ca31ed162044b48a7ae06dbc9189693e943",
+  "basis_hash": "8f87aaa2b5d329481f2d519aa74af10a5e553ba3a436bf245f36384c448f77a7",
+  "solver": {
+    "iterations": 5,
+    "final_preconditioned_relative_error": 3.5038756341420323e-10,
+    "relative_integer_vs_float_gain_discrepancy": 1.1102230246251565e-15
+  }
+}

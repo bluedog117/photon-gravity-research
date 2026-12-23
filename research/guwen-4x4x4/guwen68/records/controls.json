@@ -1,0 +1,8 @@
+{
+  "fourth_only_variance_reduction": 0.000826760451899121,
+  "third_only_variance_reduction": 0.0007800201680263524,
+  "both_variance_reduction": 0.0016069967395837092,
+  "extra_reduction_beyond_sum": 2.1611965823574272e-07,
+  "fourth_after_third": 0.0008269765715573569,
+  "third_after_fourth": 0.0007802362876845881
+}

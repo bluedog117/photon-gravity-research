@@ -1,0 +1,30 @@
+{
+  "python": "3.12.13",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "wall_seconds": 90.71634358400479,
+  "subprocess_seconds": {
+    "anchor_run.py": 6.0961259577888995,
+    "anchor_verify.py": 1.9358021668158472,
+    "compile_shells": 0.6604335838928819,
+    "compile_point": 0.41520970803685486,
+    "compile_distance": 0.5214184580836445,
+    "compile_full": 0.5770304170437157,
+    "compile_bridge": 0.48018566705286503,
+    "shells_2": 0.4608332079369575,
+    "shells_4": 4.151695207925513,
+    "point": 1.6565653330180794,
+    "distance8": 64.33130204188637,
+    "full2": 0.5528123329859227,
+    "full4": 1.6418724588584155,
+    "integer4": 1.6944912909530103,
+    "bridge4": 1.2746650830376893
+  },
+  "largest_individual_maxrss_bytes": 1243906048,
+  "unfiltered_path_search": false,
+  "comparison": {
+    "initial_run": true
+  }
+}

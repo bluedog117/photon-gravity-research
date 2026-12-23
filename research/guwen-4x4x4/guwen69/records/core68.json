@@ -1,0 +1,2684 @@
+{
+  "energy": 440.86623568519406,
+  "core": {
+    "eta": 0.06111794757392807,
+    "fraction_full": 0.2799713742977637,
+    "fraction_core": 1.0
+  },
+  "core_moments": [
+    "1340676020701605228359866406",
+    "9456941743171301500767137538276",
+    "66707949923470387546310794970476152"
+  ],
+  "added_classes": 65926,
+  "added_to_core_physical_edges": 3000000,
+  "incoming16_order": [
+    "seed",
+    "one_step",
+    "two_step",
+    "old_third",
+    "added_third"
+  ],
+  "groups": {
+    "active": {
+      "count": 21,
+      "eta": 0.06065782890467848,
+      "fraction_full": 0.27577178453446716,
+      "fraction_core": 0.9849999316043286,
+      "top": [
+        {
+          "label": 3409,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 444.0,
+          "detuning": 3.133764314805944,
+          "amplitude_integer": -16149034469,
+          "amplitude": -0.0004410433956311827,
+          "residual_per_configuration": -0.03746902274580428,
+          "H16_integer": -135864190233336,
+          "incoming16": [
+            0,
+            -19249623592236,
+            -2492954472444,
+            601128699120,
+            0
+          ],
+          "eta": 0.05298920013598239,
+          "fraction_full": 0.21045092252290035,
+          "fraction_core": 0.751687286069022
+        },
+        {
+          "label": 692,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 444.0,
+          "detuning": 3.133764314805944,
+          "amplitude_integer": -118681393540,
+          "amplitude": -0.003241286338548734,
+          "residual_per_configuration": -0.019682220360714455,
+          "H16_integer": -848692704039384,
+          "incoming16": [
+            0,
+            -9733933426584,
+            -1721651108184,
+            5875500203544,
+            0
+          ],
+          "eta": 0.027834862971738247,
+          "fraction_full": 0.05807032829110028,
+          "fraction_core": 0.20741523463516506
+        },
+        {
+          "label": 19,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 1604135299353,
+          "amplitude": 0.043810252609009455,
+          "residual_per_configuration": -0.002918583986985903,
+          "H16_integer": 11313635607635862,
+          "incoming16": [
+            -215408286701856,
+            -17739573832518,
+            -79989181540308,
+            0,
+            0
+          ],
+          "eta": 0.005837167973971805,
+          "fraction_full": 0.002553762397481161,
+          "fraction_core": 0.009121512525652374
+        },
+        {
+          "label": 3436,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 124850916600,
+          "amplitude": 0.003409781080759522,
+          "residual_per_configuration": -0.003834471359370414,
+          "H16_integer": 878434439202348,
+          "incoming16": [
+            0,
+            -19249623592236,
+            -1217049319656,
+            -6018331402560,
+            0
+          ],
+          "eta": 0.005422761400952838,
+          "fraction_full": 0.002204027952430513,
+          "fraction_core": 0.007872333226776312
+        },
+        {
+          "label": 1990,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 97717639908,
+          "amplitude": 0.002668749007924945,
+          "residual_per_configuration": -0.0016730817998843973,
+          "H16_integer": 688306356826260,
+          "incoming16": [
+            0,
+            -14491778509410,
+            -941906358642,
+            -4517412358872,
+            0
+          ],
+          "eta": 0.003346163599768794,
+          "fraction_full": 0.0008392096073398228,
+          "fraction_core": 0.0029974836157616635
+        },
+        {
+          "label": 1208,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 462.0,
+          "detuning": 21.133764314805944,
+          "amplitude_integer": 52283531076,
+          "amplitude": 0.0014279061776487378,
+          "residual_per_configuration": -0.0011585686981009377,
+          "H16_integer": 368121950965266,
+          "incoming16": [
+            0,
+            -14491778509410,
+            -1469350213920,
+            -2396782025196,
+            0
+          ],
+          "eta": 0.002317137396201875,
+          "fraction_full": 0.00040242011293132056,
+          "fraction_core": 0.0014373616372055466
+        },
+        {
+          "label": 5021,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 233538127381,
+          "amplitude": 0.0063781180792688,
+          "residual_per_configuration": -0.001491374568485333,
+          "H16_integer": 1646471482368780,
+          "incoming16": [
+            0,
+            -35479147665036,
+            0,
+            -10733717223672,
+            0
+          ],
+          "eta": 0.0021091221413302797,
+          "fraction_full": 0.0003334107263889854,
+          "fraction_core": 0.0011908743428690185
+        },
+        {
+          "label": 3364,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 30611758361,
+          "amplitude": 0.0008360322643247612,
+          "residual_per_configuration": -0.0008400697781752465,
+          "H16_integer": 215438897316444,
+          "incoming16": [
+            0,
+            -12872607119226,
+            -869115324426,
+            -1509591248400,
+            0
+          ],
+          "eta": 0.001680139556350493,
+          "fraction_full": 0.00021157620325390911,
+          "fraction_core": 0.0007557065567313576
+        },
+        {
+          "label": 269,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 462.0,
+          "detuning": 21.133764314805944,
+          "amplitude_integer": 28105981281,
+          "amplitude": 0.0007675974341075449,
+          "residual_per_configuration": -0.0010997038527105435,
+          "H16_integer": 197611390979190,
+          "incoming16": [
+            0,
+            -9733933426584,
+            609141755160,
+            -1023230978538,
+            0
+          ],
+          "eta": 0.0015552161030971954,
+          "fraction_full": 0.00018128321502950008,
+          "fraction_core": 0.000647506251252302
+        },
+        {
+          "label": 37,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 541299220518,
+          "amplitude": 0.01478332631762315,
+          "residual_per_configuration": -0.0006480778699921569,
+          "H16_integer": 3817869120306138,
+          "incoming16": [
+            -215408286701856,
+            -17739573832518,
+            -28213944983136,
+            0,
+            0
+          ],
+          "eta": 0.0012961557399843136,
+          "fraction_full": 0.00012591877234362892,
+          "fraction_core": 0.00044975588186279343
+        },
+        {
+          "label": 13753,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 457.5,
+          "detuning": 16.633764314805944,
+          "amplitude_integer": 25540462170,
+          "amplitude": 0.0006975309999535902,
+          "residual_per_configuration": -0.0004402095254584562,
+          "H16_integer": 179900942602740,
+          "incoming16": [
+            0,
+            -5714551001847,
+            -138644025963,
+            -1202045453850,
+            0
+          ],
+          "eta": 0.001245100562378346,
+          "fraction_full": 0.0001161943376080006,
+          "fraction_core": 0.0004150222068218376
+        },
+        {
+          "label": 20704,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 457.5,
+          "detuning": 16.633764314805944,
+          "amplitude_integer": -25813514360,
+          "amplitude": -0.000704988279538528,
+          "residual_per_configuration": 0.0004373746694658866,
+          "H16_integer": -181828675256898,
+          "incoming16": [
+            0,
+            5808586510917,
+            99614859933,
+            1218048487452,
+            0
+          ],
+          "eta": 0.0012370823787942128,
+          "fraction_full": 0.000114702622500361,
+          "fraction_core": 0.00040969410814967454
+        },
+        {
+          "label": 3824,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 17647304493,
+          "amplitude": 0.000481962380616066,
+          "residual_per_configuration": -0.0005012010590249173,
+          "H16_integer": 124187983408962,
+          "incoming16": [
+            0,
+            -8114762036400,
+            -9183991422,
+            -678157222464,
+            0
+          ],
+          "eta": 0.0010024021180498346,
+          "fraction_full": 7.531128489471108e-05,
+          "fraction_core": 0.0002689963753744828
+        },
+        {
+          "label": 7365,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": -2453428853,
+          "amplitude": -6.700515714074409e-05,
+          "residual_per_configuration": 0.0003352184828825686,
+          "H16_integer": -17109755887530,
+          "incoming16": [
+            0,
+            570685312014,
+            -170395638,
+            102056602488,
+            124920150
+          ],
+          "eta": 0.0006704369657651371,
+          "fraction_full": 3.368930174378179e-05,
+          "fraction_core": 0.00012033123682120273
+        },
+        {
+          "label": 21389,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 466.5,
+          "detuning": 25.633764314805944,
+          "amplitude_integer": -9685860600,
+          "amplitude": -0.0002645288086315425,
+          "residual_per_configuration": 0.00016662032626785125,
+          "H16_integer": -68225088188049,
+          "incoming16": [
+            0,
+            3429663969504,
+            185747213697,
+            454764147150,
+            0
+          ],
+          "eta": 0.00047127345035005057,
+          "fraction_full": 1.6646466227971512e-05,
+          "fraction_core": 5.945774374156965e-05
+        },
+        {
+          "label": 13705,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 13424170562,
+          "amplitude": 0.0003666251242179228,
+          "residual_per_configuration": -0.0001592557387066682,
+          "H16_integer": 94598916971961,
+          "incoming16": [
+            0,
+            -5714551001847,
+            -206990595009,
+            -644090786415,
+            0
+          ],
+          "eta": 0.00045044325112943205,
+          "fraction_full": 1.5207445709359823e-05,
+          "fraction_core": 5.43178592722338e-05
+        },
+        {
+          "label": 109,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 484.5,
+          "detuning": 43.633764314805944,
+          "amplitude_integer": -166030102143,
+          "amplitude": -0.0045344184611598795,
+          "residual_per_configuration": 0.00018190912249813187,
+          "H16_integer": -1171046487113706,
+          "incoming16": [
+            107704143350928,
+            -248518092933,
+            8563239440835,
+            0,
+            0
+          ],
+          "eta": 0.00036381824499626375,
+          "fraction_full": 9.920762549547135e-06,
+          "fraction_core": 3.543491749622911e-05
+        },
+        {
+          "label": 73,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 150357517298,
+          "amplitude": 0.004106387296100099,
+          "residual_per_configuration": -0.0001480579206383522,
+          "H16_integer": 1060514103039762,
+          "incoming16": [
+            -107704143350928,
+            -322167219081,
+            -7856801729781,
+            0,
+            0
+          ],
+          "eta": 0.00029611584127670434,
+          "fraction_full": 6.5720277532397155e-06,
+          "fraction_core": 2.347392753892772e-05
+        },
+        {
+          "label": 987,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 49088252223,
+          "amplitude": 0.00134064048767694,
+          "residual_per_configuration": -0.00016033294153148796,
+          "H16_integer": 346167716791320,
+          "incoming16": [
+            0,
+            -35479147665036,
+            0,
+            -2419620936396,
+            0
+          ],
+          "eta": 0.00022674502040900276,
+          "fraction_full": 3.853466806526874e-06,
+          "fraction_core": 1.3763788588002277e-05
+        },
+        {
+          "label": 1,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 462.0,
+          "detuning": 21.133764314805944,
+          "amplitude_integer": 811161118882,
+          "amplitude": 0.022153476417581777,
+          "residual_per_configuration": 0.00011048098146690182,
+          "H16_integer": 5721881509353336,
+          "incoming16": [
+            -215408286701856,
+            -17739573832518,
+            -41073620888034,
+            0,
+            0
+          ],
+          "eta": 0.00022096196293380365,
+          "fraction_full": 3.6594106242688305e-06,
+          "fraction_core": 1.3070659932457461e-05
+        },
+        {
+          "label": 5036,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 15389889211,
+          "amplitude": 0.0004203105150983961,
+          "residual_per_configuration": -7.26829574403104e-05,
+          "H16_integer": 108515539193391,
+          "incoming16": [
+            0,
+            -10768977226380,
+            -357318775866,
+            -768657991227,
+            0
+          ],
+          "eta": 0.00020557844833094687,
+          "fraction_full": 3.1676068499207783e-06,
+          "fraction_core": 1.1314038293614504e-05
+        }
+      ]
+    },
+    "fixed": {
+      "count": 61911,
+      "eta": 0.007485406349702899,
+      "fraction_full": 0.004199589763296555,
+      "fraction_core": 0.015000068395671336,
+      "top": [
+        {
+          "label": 6739,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 5932301741,
+          "amplitude": 0.00016201603314315254,
+          "residual_per_configuration": -0.0014438774846479185,
+          "H16_integer": 40999731338772,
+          "incoming16": [
+            0,
+            -6495590646216,
+            -627509738004,
+            0,
+            0
+          ],
+          "eta": 0.0020419511211942363,
+          "fraction_full": 0.0003125120660131961,
+          "fraction_core": 0.001116228638720842
+        },
+        {
+          "label": 13849,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 502.5,
+          "detuning": 61.633764314805944,
+          "amplitude_integer": 2362727695,
+          "amplitude": 6.45280340168328e-05,
+          "residual_per_configuration": -0.000673117460760728,
+          "H16_integer": 16272005074761,
+          "incoming16": [
+            0,
+            -2526042765342,
+            -198282827697,
+            0,
+            0
+          ],
+          "eta": 0.001903863684155922,
+          "fraction_full": 0.00027167383016342986,
+          "fraction_core": 0.0009703628838657306
+        },
+        {
+          "label": 23261,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": -2306712029,
+          "amplitude": -6.299820016895743e-05,
+          "residual_per_configuration": 0.0006274338537837867,
+          "H16_integer": -15903642088200,
+          "incoming16": [
+            0,
+            2620078274412,
+            188327616636,
+            0,
+            0
+          ],
+          "eta": 0.001774650931026097,
+          "fraction_full": 0.00023604890408222303,
+          "fraction_core": 0.000843117996167612
+        },
+        {
+          "label": 7347,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 475.5,
+          "detuning": 34.633764314805944,
+          "amplitude_integer": -1187731432,
+          "amplitude": -3.24379209712347e-05,
+          "residual_per_configuration": 0.0004969946225081474,
+          "H16_integer": -8086927480695,
+          "incoming16": [
+            0,
+            949162858323,
+            170395638,
+            0,
+            0
+          ],
+          "eta": 0.0009939892450162948,
+          "fraction_full": 7.405245768150221e-05,
+          "fraction_core": 0.0002645001042240257
+        },
+        {
+          "label": 0,
+          "level": 0,
+          "multiplicity": 1,
+          "diagonal": 444.0,
+          "detuning": 3.133764314805944,
+          "amplitude_integer": 35901381116976,
+          "amplitude": 0.9804962065116463,
+          "residual_per_configuration": 0.000770516292672385,
+          "H16_integer": 253243759388760480,
+          "incoming16": [
+            0,
+            -1799652066237024,
+            0,
+            0,
+            0
+          ],
+          "eta": 0.000770516292672385,
+          "fraction_full": 4.4497924894519124e-05,
+          "fraction_core": 0.00015893740924810882
+        },
+        {
+          "label": 43489,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 547.5,
+          "detuning": 106.63376431480594,
+          "amplitude_integer": 26677219133,
+          "amplitude": 0.000728576766307692,
+          "residual_per_configuration": -0.00016824690904757386,
+          "H16_integer": 188078795667129,
+          "incoming16": [
+            0,
+            -43361894653908,
+            -920392884654,
+            -1331356399389,
+            0
+          ],
+          "eta": 0.0006729876361902954,
+          "fraction_full": 3.394613055983124e-05,
+          "fraction_core": 0.00012124857637669705
+        },
+        {
+          "label": 1823,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 15757340925,
+          "amplitude": 0.0004303459232204207,
+          "residual_per_configuration": -0.0002370275801082367,
+          "H16_integer": 111011211028329,
+          "incoming16": [
+            0,
+            -11149275068094,
+            -356374593612,
+            -768574707165,
+            0
+          ],
+          "eta": 0.0006704152368910871,
+          "fraction_full": 3.368711803742537e-05,
+          "fraction_core": 0.0001203234370725252
+        },
+        {
+          "label": 57855,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 547.5,
+          "detuning": 106.63376431480594,
+          "amplitude_integer": 25860404728,
+          "amplitude": 0.0007062688940028054,
+          "residual_per_configuration": -0.00016208394795825864,
+          "H16_integer": 182320711956024,
+          "incoming16": [
+            0,
+            -41996635315764,
+            -926412777384,
+            -1293385368108,
+            0
+          ],
+          "eta": 0.0006483357918330345,
+          "fraction_full": 3.150475462997592e-05,
+          "fraction_core": 0.00011252848513173001
+        },
+        {
+          "label": 20656,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 493.5,
+          "detuning": 52.633764314805944,
+          "amplitude_integer": -7407424124,
+          "amplitude": -0.0002023028370396191,
+          "residual_per_configuration": 0.0001732836606078599,
+          "H16_integer": -52149413085780,
+          "incoming16": [
+            0,
+            5808586510917,
+            178156746651,
+            352864539756,
+            0
+          ],
+          "eta": 0.0004901202059385838,
+          "fraction_full": 1.8004510589005394e-05,
+          "fraction_core": 6.430839807878603e-05
+        },
+        {
+          "label": 3400,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 19852171199,
+          "amplitude": 0.0005421791013615136,
+          "residual_per_configuration": -0.00023539634549817417,
+          "H16_integer": 139896525223146,
+          "incoming16": [
+            0,
+            -12872607119226,
+            -1560232105224,
+            -994023013380,
+            0
+          ],
+          "eta": 0.00047079269099634834,
+          "fraction_full": 1.661252049084376e-05,
+          "fraction_core": 5.933649657045119e-05
+        },
+        {
+          "label": 2578,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 13193672162,
+          "amplitude": 0.00036033002359016066,
+          "residual_per_configuration": -0.0001611137558041017,
+          "H16_integer": 92971925064654,
+          "incoming16": [
+            0,
+            -11149076860110,
+            -357462722694,
+            -648715139358,
+            0
+          ],
+          "eta": 0.00045569851708605517,
+          "fraction_full": 1.5564362480077735e-05,
+          "fraction_core": 5.559269235691306e-05
+        },
+        {
+          "label": 5060,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 12948021479,
+          "amplitude": 0.0003536211016680844,
+          "residual_per_configuration": -0.00016070494807451417,
+          "H16_integer": 91239379093470,
+          "incoming16": [
+            0,
+            -10931838776076,
+            -359915513574,
+            -638701761552,
+            0
+          ],
+          "eta": 0.00045454223421488387,
+          "fraction_full": 1.5485477108963633e-05,
+          "fraction_core": 5.53109300827807e-05
+        },
+        {
+          "label": 2119,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 13148766958,
+          "amplitude": 0.0003591036255852713,
+          "residual_per_configuration": -0.00015648077673781913,
+          "H16_integer": 92657884275855,
+          "incoming16": [
+            0,
+            -11149275068094,
+            -318278138802,
+            -643937638593,
+            0
+          ],
+          "eta": 0.00044259447342660026,
+          "fraction_full": 1.4682096672924182e-05,
+          "fraction_core": 5.244142087651086e-05
+        },
+        {
+          "label": 1337,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 11290287203,
+          "amplitude": 0.0003083470169824187,
+          "residual_per_configuration": -0.00013385629216520895,
+          "H16_integer": 79561683214170,
+          "incoming16": [
+            0,
+            -11149275068094,
+            -315247740486,
+            -560603767986,
+            0
+          ],
+          "eta": 0.00037860276757802785,
+          "fraction_full": 1.074344771457446e-05,
+          "fraction_core": 3.83733792125057e-05
+        },
+        {
+          "label": 51947,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 522.75,
+          "detuning": 81.88376431480594,
+          "amplitude_integer": -4232649710,
+          "amplitude": -0.00011559714013857931,
+          "residual_per_configuration": 9.07328029154645e-05,
+          "H16_integer": -29803361849856,
+          "incoming16": [
+            0,
+            5355632415471,
+            38245654572,
+            193565214084,
+            11077040457
+          ],
+          "eta": 0.000362931211661858,
+          "fraction_full": 9.872445460395928e-06,
+          "fraction_core": 3.526233882002552e-05
+        },
+        {
+          "label": 24673,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 511.5,
+          "detuning": 70.63376431480594,
+          "amplitude_integer": -746124142,
+          "amplitude": -2.0377263159712607e-05,
+          "residual_per_configuration": 0.00018109993077141087,
+          "H16_integer": -5156957971350,
+          "incoming16": [
+            0,
+            949162858323,
+            159148455,
+            0,
+            0
+          ],
+          "eta": 0.0003621998615428217,
+          "fraction_full": 9.83269721538343e-06,
+          "fraction_core": 3.512036628761146e-05
+        },
+        {
+          "label": 2819,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 11292606072,
+          "amplitude": 0.000308410347199451,
+          "residual_per_configuration": -0.00012100307531486213,
+          "H16_integer": 79585570226979,
+          "incoming16": [
+            0,
+            -11149076860110,
+            -315950045592,
+            -555023323383,
+            0
+          ],
+          "eta": 0.0003422483803982621,
+          "fraction_full": 8.779280179179857e-06,
+          "fraction_core": 3.135777791997638e-05
+        },
+        {
+          "label": 11881,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 493.5,
+          "detuning": 52.633764314805944,
+          "amplitude_integer": 4371031490,
+          "amplitude": 0.00011937646021259651,
+          "residual_per_configuration": -0.00011953758738444229,
+          "H16_integer": 30762612284994,
+          "incoming16": [
+            0,
+            -3335628460434,
+            -206928107766,
+            -208495791846,
+            0
+          ],
+          "eta": 0.00033810335458487456,
+          "fraction_full": 8.567913345293435e-06,
+          "fraction_core": 3.060281918743959e-05
+        },
+        {
+          "label": 43553,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 565.5,
+          "detuning": 124.63376431480594,
+          "amplitude_integer": 9421232181,
+          "amplitude": 0.00025730158915162157,
+          "residual_per_configuration": -8.313430905063497e-05,
+          "H16_integer": 66407346575562,
+          "incoming16": [
+            0,
+            -17853828761868,
+            -509101474878,
+            -473031961380,
+            0
+          ],
+          "eta": 0.00033253723620253983,
+          "fraction_full": 8.288132240673292e-06,
+          "fraction_core": 2.960349879148161e-05
+        },
+        {
+          "label": 5436,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 9531212448,
+          "amplitude": 0.00026030524057754536,
+          "residual_per_configuration": -0.00011575407330204719,
+          "H16_integer": 67164021721053,
+          "incoming16": [
+            0,
+            -10768977226380,
+            -288800982558,
+            -467890040697,
+            0
+          ],
+          "eta": 0.000327401960727369,
+          "fraction_full": 8.034126357544861e-06,
+          "fraction_core": 2.869624217010187e-05
+        },
+        {
+          "label": 16864,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 502.5,
+          "detuning": 61.633764314805944,
+          "amplitude_integer": 5898815827,
+          "amplitude": 0.00016110150532759032,
+          "residual_per_configuration": -0.00011535409352081133,
+          "H16_integer": 41541839651499,
+          "incoming16": [
+            0,
+            -5456740336221,
+            -145538460426,
+            -282360800934,
+            0
+          ],
+          "eta": 0.0003262706470647715,
+          "fraction_full": 7.978699606257524e-06,
+          "fraction_core": 2.8498269247240165e-05
+        },
+        {
+          "label": 57198,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7595971023,
+          "amplitude": 0.00020745220771749588,
+          "residual_per_configuration": 8.02716825197341e-05,
+          "H16_integer": 53627941454370,
+          "incoming16": [
+            0,
+            -21481958724330,
+            -348192293370,
+            -380082221562,
+            0
+          ],
+          "eta": 0.0003210867300789364,
+          "fraction_full": 7.727176292776593e-06,
+          "fraction_core": 2.7599879852567897e-05
+        },
+        {
+          "label": 44043,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7595971023,
+          "amplitude": 0.00020745220771749588,
+          "residual_per_configuration": 8.027167985692902e-05,
+          "H16_integer": 53627941452810,
+          "incoming16": [
+            0,
+            -21481958725734,
+            -348192293376,
+            -380082221712,
+            0
+          ],
+          "eta": 0.000321086719427716,
+          "fraction_full": 7.727175780118497e-06,
+          "fraction_core": 2.7599878021458922e-05
+        },
+        {
+          "label": 56926,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596000012,
+          "amplitude": 0.00020745299943089647,
+          "residual_per_configuration": 8.026861672487528e-05,
+          "H16_integer": 53628144142620,
+          "incoming16": [
+            0,
+            -21481971961926,
+            -348193881960,
+            -380154133302,
+            0
+          ],
+          "eta": 0.0003210744668995011,
+          "fraction_full": 7.726586060101355e-06,
+          "fraction_core": 2.7597771663197754e-05
+        },
+        {
+          "label": 43771,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596009449,
+          "amplitude": 0.00020745325716311773,
+          "residual_per_configuration": 8.026769936008914e-05,
+          "H16_integer": 53628210172458,
+          "incoming16": [
+            0,
+            -21481972102824,
+            -348193733874,
+            -380182329660,
+            0
+          ],
+          "eta": 0.0003210707974403565,
+          "fraction_full": 7.72640945166448e-06,
+          "fraction_core": 2.7597140854289817e-05
+        },
+        {
+          "label": 57214,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596016604,
+          "amplitude": 0.00020745345257204459,
+          "residual_per_configuration": 8.026696525261673e-05,
+          "H16_integer": 53628260212749,
+          "incoming16": [
+            0,
+            -21481971961926,
+            -348194391930,
+            -380203207731,
+            0
+          ],
+          "eta": 0.0003210678610104669,
+          "fraction_full": 7.726268124853793e-06,
+          "fraction_core": 2.7596636064073165e-05
+        },
+        {
+          "label": 44059,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596017095,
+          "amplitude": 0.0002074534659816579,
+          "residual_per_configuration": 8.02669489392699e-05,
+          "H16_integer": 53628263666637,
+          "incoming16": [
+            0,
+            -21481972102824,
+            -348194390820,
+            -380204516199,
+            0
+          ],
+          "eta": 0.00032106779575707955,
+          "fraction_full": 7.726264984302049e-06,
+          "fraction_core": 2.759662484667013e-05
+        },
+        {
+          "label": 57131,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596045078,
+          "amplitude": 0.0002074542302203722,
+          "residual_per_configuration": 8.026429048860544e-05,
+          "H16_integer": 53628459497346,
+          "incoming16": [
+            0,
+            -21481983561840,
+            -348195669624,
+            -380275329942,
+            0
+          ],
+          "eta": 0.00032105716195442174,
+          "fraction_full": 7.72575320319137e-06,
+          "fraction_core": 2.7594796870106594e-05
+        },
+        {
+          "label": 57058,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596045226,
+          "amplitude": 0.00020745423426237375,
+          "residual_per_configuration": 8.026427517534921e-05,
+          "H16_integer": 53628460532346,
+          "incoming16": [
+            0,
+            -21481983561840,
+            -348195722520,
+            -380275719678,
+            0
+          ],
+          "eta": 0.0003210571007013968,
+          "fraction_full": 7.72575025526954e-06,
+          "fraction_core": 2.7594786340737872e-05
+        },
+        {
+          "label": 43903,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596049272,
+          "amplitude": 0.000207454344761957,
+          "residual_per_configuration": 8.026387600783772e-05,
+          "H16_integer": 53628488838411,
+          "incoming16": [
+            0,
+            -21481982170848,
+            -348195586722,
+            -380289335667,
+            0
+          ],
+          "eta": 0.00032105550403135083,
+          "fraction_full": 7.725673412593796e-06,
+          "fraction_core": 2.7594511874550264e-05
+        },
+        {
+          "label": 43976,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596049307,
+          "amplitude": 0.00020745434571783577,
+          "residual_per_configuration": 8.026387375453795e-05,
+          "H16_integer": 53628489083976,
+          "incoming16": [
+            0,
+            -21481982170848,
+            -348195529902,
+            -380289496362,
+            0
+          ],
+          "eta": 0.00032105549501815174,
+          "fraction_full": 7.725672978818138e-06,
+          "fraction_core": 2.759451032519308e-05
+        },
+        {
+          "label": 56974,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 624.0,
+          "detuning": 183.13376431480594,
+          "amplitude_integer": 7596117268,
+          "amplitude": 0.0002074562017885667,
+          "residual_per_configuration": 8.020691517620774e-05,
+          "H16_integer": 53628935102250,
+          "incoming16": [
+            0,
+            -21482016753996,
+            -348199662654,
+            -380483284812,
+            0
+          ],
+          "eta": 0.0003208276607048309,
+          "fraction_full": 7.714711952582484e-06,
+          "fraction_core": 2.7555359800382657e-05
+        }
+      ]
+    },
+    "seed": {
+      "count": 1,
+      "eta": 0.000770516292672385,
+      "fraction_full": 4.4497924894519124e-05,
+      "fraction_core": 0.00015893740924810882,
+      "top": [
+        {
+          "label": 0,
+          "level": 0,
+          "multiplicity": 1,
+          "diagonal": 444.0,
+          "detuning": 3.133764314805944,
+          "amplitude_integer": 35901381116976,
+          "amplitude": 0.9804962065116463,
+          "residual_per_configuration": 0.000770516292672385,
+          "H16_integer": 253243759388760480,
+          "incoming16": [
+            0,
+            -1799652066237024,
+            0,
+            0,
+            0
+          ],
+          "eta": 0.000770516292672385,
+          "fraction_full": 4.4497924894519124e-05,
+          "fraction_core": 0.00015893740924810882
+        }
+      ]
+    },
+    "one_step": {
+      "count": 164,
+      "eta": 0.006069445690293983,
+      "fraction_full": 0.00276104932566387,
+      "fraction_core": 0.009861898676567393,
+      "top": [
+        {
+          "label": 19,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 1604135299353,
+          "amplitude": 0.043810252609009455,
+          "residual_per_configuration": -0.002918583986985903,
+          "H16_integer": 11313635607635862,
+          "incoming16": [
+            -215408286701856,
+            -17739573832518,
+            -79989181540308,
+            0,
+            0
+          ],
+          "eta": 0.005837167973971805,
+          "fraction_full": 0.002553762397481161,
+          "fraction_core": 0.009121512525652374
+        },
+        {
+          "label": 37,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 541299220518,
+          "amplitude": 0.01478332631762315,
+          "residual_per_configuration": -0.0006480778699921569,
+          "H16_integer": 3817869120306138,
+          "incoming16": [
+            -215408286701856,
+            -17739573832518,
+            -28213944983136,
+            0,
+            0
+          ],
+          "eta": 0.0012961557399843136,
+          "fraction_full": 0.00012591877234362892,
+          "fraction_core": 0.00044975588186279343
+        },
+        {
+          "label": 109,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 484.5,
+          "detuning": 43.633764314805944,
+          "amplitude_integer": -166030102143,
+          "amplitude": -0.0045344184611598795,
+          "residual_per_configuration": 0.00018190912249813187,
+          "H16_integer": -1171046487113706,
+          "incoming16": [
+            107704143350928,
+            -248518092933,
+            8563239440835,
+            0,
+            0
+          ],
+          "eta": 0.00036381824499626375,
+          "fraction_full": 9.920762549547135e-06,
+          "fraction_core": 3.543491749622911e-05
+        },
+        {
+          "label": 73,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 150357517298,
+          "amplitude": 0.004106387296100099,
+          "residual_per_configuration": -0.0001480579206383522,
+          "H16_integer": 1060514103039762,
+          "incoming16": [
+            -107704143350928,
+            -322167219081,
+            -7856801729781,
+            0,
+            0
+          ],
+          "eta": 0.00029611584127670434,
+          "fraction_full": 6.5720277532397155e-06,
+          "fraction_core": 2.347392753892772e-05
+        },
+        {
+          "label": 147,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 511.5,
+          "detuning": 70.63376431480594,
+          "amplitude_integer": 810441244906,
+          "amplitude": 0.022133816068016544,
+          "residual_per_configuration": -0.00011536635634265156,
+          "H16_integer": 5716671306980640,
+          "incoming16": [
+            -861633146807424,
+            -13989552525168,
+            -40357141997472,
+            0,
+            0
+          ],
+          "eta": 0.0002307327126853031,
+          "fraction_full": 3.990198031131426e-06,
+          "fraction_core": 1.425216431908374e-05
+        },
+        {
+          "label": 1,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 462.0,
+          "detuning": 21.133764314805944,
+          "amplitude_integer": 811161118882,
+          "amplitude": 0.022153476417581777,
+          "residual_per_configuration": 0.00011048098146690182,
+          "H16_integer": 5721881509353336,
+          "incoming16": [
+            -215408286701856,
+            -17739573832518,
+            -41073620888034,
+            0,
+            0
+          ],
+          "eta": 0.00022096196293380365,
+          "fraction_full": 3.6594106242688305e-06,
+          "fraction_core": 1.3070659932457461e-05
+        },
+        {
+          "label": 4,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 254077211996,
+          "amplitude": 0.006939057350229235,
+          "residual_per_configuration": -6.605939324549873e-05,
+          "H16_integer": 1792186323629631,
+          "incoming16": [
+            -215408286701856,
+            -3975432623424,
+            -12917182229217,
+            0,
+            0
+          ],
+          "eta": 0.00018684417969984385,
+          "fraction_full": 2.6165874479015734e-06,
+          "fraction_core": 9.345910646988861e-06
+        },
+        {
+          "label": 22,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 254044177332,
+          "amplitude": 0.006938155146421814,
+          "residual_per_configuration": -6.52366897918034e-05,
+          "H16_integer": 1791953783721666,
+          "incoming16": [
+            -215408286701856,
+            -3975518437284,
+            -12886416120570,
+            0,
+            0
+          ],
+          "eta": 0.0001845172229357896,
+          "fraction_full": 2.551819343975728e-06,
+          "fraction_core": 9.11457233931973e-06
+        },
+        {
+          "label": 41,
+          "level": 1,
+          "multiplicity": 16,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190118878054,
+          "amplitude": 0.0051923027170131,
+          "residual_per_configuration": -3.3836840062217034e-05,
+          "H16_integer": 1341052082348379,
+          "incoming16": [
+            -215408286701856,
+            -3422044914660,
+            -9739043248929,
+            0,
+            0
+          ],
+          "eta": 0.00013534736024886813,
+          "fraction_full": 1.3730162768985535e-06,
+          "fraction_core": 4.904130932465551e-06
+        },
+        {
+          "label": 23,
+          "level": 1,
+          "multiplicity": 16,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190114039339,
+          "amplitude": 0.005192170567732089,
+          "residual_per_configuration": -3.371658843558289e-05,
+          "H16_integer": 1341018021180516,
+          "incoming16": [
+            -215408286701856,
+            -3422044914660,
+            -9733155985752,
+            0,
+            0
+          ],
+          "eta": 0.00013486635374233152,
+          "fraction_full": 1.3632745837940461e-06,
+          "fraction_core": 4.869335614090799e-06
+        },
+        {
+          "label": 5,
+          "level": 1,
+          "multiplicity": 16,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190107901717,
+          "amplitude": 0.00519200294423403,
+          "residual_per_configuration": -3.369458640402637e-05,
+          "H16_integer": 1340974740145455,
+          "incoming16": [
+            -215408286701856,
+            -3422044914660,
+            -9725764813581,
+            0,
+            0
+          ],
+          "eta": 0.00013477834561610548,
+          "fraction_full": 1.3614959326833348e-06,
+          "fraction_core": 4.862982639201231e-06
+        },
+        {
+          "label": 50,
+          "level": 1,
+          "multiplicity": 16,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190077278920,
+          "amplitude": 0.005191166610495407,
+          "residual_per_configuration": -3.3429144237770024e-05,
+          "H16_integer": 1340758886738481,
+          "incoming16": [
+            -215408286701856,
+            -3421389325680,
+            -9689451997503,
+            0,
+            0
+          ],
+          "eta": 0.0001337165769510801,
+          "fraction_full": 1.3401290046379605e-06,
+          "fraction_core": 4.786664379525692e-06
+        },
+        {
+          "label": 14,
+          "level": 1,
+          "multiplicity": 16,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190077187780,
+          "amplitude": 0.005191164121387148,
+          "residual_per_configuration": -3.342721841089036e-05,
+          "H16_integer": 1340758244977944,
+          "incoming16": [
+            -215408286701856,
+            -3421389325680,
+            -9689341306200,
+            0,
+            0
+          ],
+          "eta": 0.00013370887364356143,
+          "fraction_full": 1.3399746015159163e-06,
+          "fraction_core": 4.786112883422094e-06
+        },
+        {
+          "label": 32,
+          "level": 1,
+          "multiplicity": 16,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190077087580,
+          "amplitude": 0.0051911613848428465,
+          "residual_per_configuration": -3.342388801317568e-05,
+          "H16_integer": 1340757540132303,
+          "incoming16": [
+            -215408286701856,
+            -3421389325680,
+            -9689218900641,
+            0,
+            0
+          ],
+          "eta": 0.00013369555205270273,
+          "fraction_full": 1.3397076079548008e-06,
+          "fraction_core": 4.785159237493881e-06
+        },
+        {
+          "label": 40,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 217837829993,
+          "amplitude": 0.005949330061897524,
+          "residual_per_configuration": -4.694849804265308e-05,
+          "H16_integer": 1536570000880782,
+          "incoming16": [
+            -215408286701856,
+            -3975432623424,
+            -11146756697154,
+            0,
+            0
+          ],
+          "eta": 0.00013279040532993336,
+          "fraction_full": 1.3216288155512245e-06,
+          "fraction_core": 4.720585520095371e-06
+        },
+        {
+          "label": 2,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 217833688195,
+          "amplitude": 0.005949216945992208,
+          "residual_per_configuration": -4.662353055352067e-05,
+          "H16_integer": 1536540975600162,
+          "incoming16": [
+            -215408286701856,
+            -3975518437284,
+            -11142097898538,
+            0,
+            0
+          ],
+          "eta": 0.00013187125846901058,
+          "fraction_full": 1.3033960707784775e-06,
+          "fraction_core": 4.655461916589551e-06
+        },
+        {
+          "label": 28,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 254029592246,
+          "amplitude": 0.0069377568157434465,
+          "residual_per_configuration": -6.495973204713224e-05,
+          "H16_integer": 1791851064825516,
+          "incoming16": [
+            -215408286701856,
+            -3974796378390,
+            -12873643110366,
+            0,
+            0
+          ],
+          "eta": 0.00012991946409426447,
+          "fraction_full": 1.2650991003256008e-06,
+          "fraction_core": 4.518673037551703e-06
+        },
+        {
+          "label": 162,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 538.5,
+          "detuning": 97.63376431480594,
+          "amplitude_integer": 582898021882,
+          "amplitude": 0.015919423750753572,
+          "residual_per_configuration": -5.633102103055743e-05,
+          "H16_integer": 4111647905690934,
+          "incoming16": [
+            -861633146807424,
+            -19450589877744,
+            -29517714159210,
+            0,
+            0
+          ],
+          "eta": 0.00011266204206111486,
+          "fraction_full": 9.513303311477389e-07,
+          "fraction_core": 3.397955714343678e-06
+        },
+        {
+          "label": 133,
+          "level": 1,
+          "multiplicity": 16,
+          "diagonal": 525.0,
+          "detuning": 84.13376431480594,
+          "amplitude_integer": 83373300477,
+          "amplitude": 0.0022769933160983573,
+          "residual_per_configuration": -2.7467829987426142e-05,
+          "H16_integer": 588087478223886,
+          "incoming16": [
+            -107704143350928,
+            -250119901431,
+            -4293982530555,
+            0,
+            0
+          ],
+          "eta": 0.00010987131994970455,
+          "fraction_full": 9.0478374559787e-07,
+          "fraction_core": 3.2317009118067433e-06
+        },
+        {
+          "label": 38,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190694238377,
+          "amplitude": 0.005208016280016169,
+          "residual_per_configuration": -3.8136068709995554e-05,
+          "H16_integer": 1345108074688530,
+          "incoming16": [
+            -215408286701856,
+            -3975518437284,
+            -9879752212842,
+            0,
+            0
+          ],
+          "eta": 0.00010786509117053585,
+          "fraction_full": 8.720430710917167e-07,
+          "fraction_core": 3.114757975807394e-06
+        },
+        {
+          "label": 79,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 93736754330,
+          "amplitude": 0.002560027753022017,
+          "residual_per_configuration": -3.5708863838826335e-05,
+          "H16_integer": 661185000449601,
+          "incoming16": [
+            -107704143350928,
+            -225163527936,
+            -4776336420015,
+            0,
+            0
+          ],
+          "eta": 0.00010099991907560475,
+          "fraction_full": 7.645715919665332e-07,
+          "fraction_core": 2.7308920202440868e-06
+        },
+        {
+          "label": 91,
+          "level": 1,
+          "multiplicity": 4,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 107389073027,
+          "amplitude": 0.0029328837902001218,
+          "residual_per_configuration": -5.0132012228599366e-05,
+          "H16_integer": 757478092308858,
+          "incoming16": [
+            -107704143350928,
+            -451072551894,
+            -5506852183344,
+            0,
+            0
+          ],
+          "eta": 0.00010026402445719873,
+          "fraction_full": 7.534707042258595e-07,
+          "fraction_core": 2.69124193898661e-06
+        },
+        {
+          "label": 20,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190671364225,
+          "amplitude": 0.005207391568136977,
+          "residual_per_configuration": -3.511759447455609e-05,
+          "H16_integer": 1344948491996133,
+          "incoming16": [
+            -215408286701856,
+            -3975432623424,
+            -9850571720187,
+            0,
+            0
+          ],
+          "eta": 9.932755676767137e-05,
+          "fraction_full": 7.394615756116486e-07,
+          "fraction_core": 2.6412042212043926e-06
+        },
+        {
+          "label": 150,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 518.25,
+          "detuning": 77.38376431480594,
+          "amplitude_integer": -90537752902,
+          "amplitude": -0.002472660396469369,
+          "residual_per_configuration": 3.411038982697604e-05,
+          "H16_integer": -638620629432762,
+          "incoming16": [
+            107704143350928,
+            -213402065853,
+            4627676345547,
+            0,
+            0
+          ],
+          "eta": 9.647875182228552e-05,
+          "fraction_full": 6.976529875973987e-07,
+          "fraction_core": 2.491872568569848e-06
+        },
+        {
+          "label": 47,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190095524993,
+          "amplitude": 0.005191664925735758,
+          "residual_per_configuration": -3.358185766047557e-05,
+          "H16_integer": 1340887502511885,
+          "incoming16": [
+            -215408286701856,
+            -3421650178284,
+            -9711214950183,
+            0,
+            0
+          ],
+          "eta": 9.498383710625472e-05,
+          "fraction_full": 6.762005597401985e-07,
+          "fraction_core": 2.4152489212022974e-06
+        },
+        {
+          "label": 13,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190095035925,
+          "amplitude": 0.005191651568886973,
+          "residual_per_configuration": -3.357790829471804e-05,
+          "H16_integer": 1340884055008524,
+          "incoming16": [
+            -215408286701856,
+            -3421650284118,
+            -9710624602302,
+            0,
+            0
+          ],
+          "eta": 9.497266661302059e-05,
+          "fraction_full": 6.760415211111746e-07,
+          "fraction_core": 2.4146808680239227e-06
+        },
+        {
+          "label": 11,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190093483252,
+          "amplitude": 0.005191609164112029,
+          "residual_per_configuration": -3.353168947965638e-05,
+          "H16_integer": 1340873129748129,
+          "incoming16": [
+            -215408286701856,
+            -3421650178284,
+            -9708731100243,
+            0,
+            0
+          ],
+          "eta": 9.484194006282657e-05,
+          "fraction_full": 6.741817070117867e-07,
+          "fraction_core": 2.4080379956800886e-06
+        },
+        {
+          "label": 29,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190092990732,
+          "amplitude": 0.00519159571298629,
+          "residual_per_configuration": -3.3512647717158914e-05,
+          "H16_integer": 1340869666736700,
+          "incoming16": [
+            -215408286701856,
+            -3421650284118,
+            -9708127760718,
+            0,
+            0
+          ],
+          "eta": 9.478808182527575e-05,
+          "fraction_full": 6.734162243847764e-07,
+          "fraction_core": 2.405303849630585e-06
+        },
+        {
+          "label": 49,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190087003057,
+          "amplitude": 0.005191432184663961,
+          "residual_per_configuration": -3.3499833199664366e-05,
+          "H16_integer": 1340827438024260,
+          "incoming16": [
+            -215408286701856,
+            -3421650284118,
+            -9700922228358,
+            0,
+            0
+          ],
+          "eta": 9.475183689640363e-05,
+          "fraction_full": 6.729013230142421e-07,
+          "fraction_core": 2.4034647281424475e-06
+        },
+        {
+          "label": 31,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190086039108,
+          "amplitude": 0.005191405858425016,
+          "residual_per_configuration": -3.345297052652764e-05,
+          "H16_integer": 1340820665917608,
+          "incoming16": [
+            -215408286701856,
+            -3421650178284,
+            -9699736077900,
+            0,
+            0
+          ],
+          "eta": 9.46192892405656e-05,
+          "fraction_full": 6.710200062771805e-07,
+          "fraction_core": 2.396745052812138e-06
+        },
+        {
+          "label": 42,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190071672408,
+          "amplitude": 0.005191013492047683,
+          "residual_per_configuration": -3.339206963864151e-05,
+          "H16_integer": 1340719360909122,
+          "incoming16": [
+            -215408286701856,
+            -3421285188858,
+            -9682794600612,
+            0,
+            0
+          ],
+          "eta": 9.444703551734734e-05,
+          "fraction_full": 6.685790561515373e-07,
+          "fraction_core": 2.3880264824519865e-06
+        },
+        {
+          "label": 24,
+          "level": 1,
+          "multiplicity": 8,
+          "diagonal": 516.0,
+          "detuning": 75.13376431480594,
+          "amplitude_integer": 190071541359,
+          "amplitude": 0.005191009912991854,
+          "residual_per_configuration": -3.3391355016648646e-05,
+          "H16_integer": 1340718436926513,
+          "incoming16": [
+            -215408286701856,
+            -3421285173234,
+            -9682636658301,
+            0,
+            0
+          ],
+          "eta": 9.444501426111878e-05,
+          "fraction_full": 6.68550440004639e-07,
+          "fraction_core": 2.387924271477847e-06
+        }
+      ]
+    },
+    "two_step": {
+      "count": 61767,
+      "eta": 0.060810950077306955,
+      "fraction_full": 0.2771658270472053,
+      "fraction_core": 0.9899791639141845,
+      "top": [
+        {
+          "label": 3409,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 444.0,
+          "detuning": 3.133764314805944,
+          "amplitude_integer": -16149034469,
+          "amplitude": -0.0004410433956311827,
+          "residual_per_configuration": -0.03746902274580428,
+          "H16_integer": -135864190233336,
+          "incoming16": [
+            0,
+            -19249623592236,
+            -2492954472444,
+            601128699120,
+            0
+          ],
+          "eta": 0.05298920013598239,
+          "fraction_full": 0.21045092252290035,
+          "fraction_core": 0.751687286069022
+        },
+        {
+          "label": 692,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 444.0,
+          "detuning": 3.133764314805944,
+          "amplitude_integer": -118681393540,
+          "amplitude": -0.003241286338548734,
+          "residual_per_configuration": -0.019682220360714455,
+          "H16_integer": -848692704039384,
+          "incoming16": [
+            0,
+            -9733933426584,
+            -1721651108184,
+            5875500203544,
+            0
+          ],
+          "eta": 0.027834862971738247,
+          "fraction_full": 0.05807032829110028,
+          "fraction_core": 0.20741523463516506
+        },
+        {
+          "label": 3436,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 124850916600,
+          "amplitude": 0.003409781080759522,
+          "residual_per_configuration": -0.003834471359370414,
+          "H16_integer": 878434439202348,
+          "incoming16": [
+            0,
+            -19249623592236,
+            -1217049319656,
+            -6018331402560,
+            0
+          ],
+          "eta": 0.005422761400952838,
+          "fraction_full": 0.002204027952430513,
+          "fraction_core": 0.007872333226776312
+        },
+        {
+          "label": 1990,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 97717639908,
+          "amplitude": 0.002668749007924945,
+          "residual_per_configuration": -0.0016730817998843973,
+          "H16_integer": 688306356826260,
+          "incoming16": [
+            0,
+            -14491778509410,
+            -941906358642,
+            -4517412358872,
+            0
+          ],
+          "eta": 0.003346163599768794,
+          "fraction_full": 0.0008392096073398228,
+          "fraction_core": 0.0029974836157616635
+        },
+        {
+          "label": 1208,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 462.0,
+          "detuning": 21.133764314805944,
+          "amplitude_integer": 52283531076,
+          "amplitude": 0.0014279061776487378,
+          "residual_per_configuration": -0.0011585686981009377,
+          "H16_integer": 368121950965266,
+          "incoming16": [
+            0,
+            -14491778509410,
+            -1469350213920,
+            -2396782025196,
+            0
+          ],
+          "eta": 0.002317137396201875,
+          "fraction_full": 0.00040242011293132056,
+          "fraction_core": 0.0014373616372055466
+        },
+        {
+          "label": 5021,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": 233538127381,
+          "amplitude": 0.0063781180792688,
+          "residual_per_configuration": -0.001491374568485333,
+          "H16_integer": 1646471482368780,
+          "incoming16": [
+            0,
+            -35479147665036,
+            0,
+            -10733717223672,
+            0
+          ],
+          "eta": 0.0021091221413302797,
+          "fraction_full": 0.0003334107263889854,
+          "fraction_core": 0.0011908743428690185
+        },
+        {
+          "label": 6739,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 5932301741,
+          "amplitude": 0.00016201603314315254,
+          "residual_per_configuration": -0.0014438774846479185,
+          "H16_integer": 40999731338772,
+          "incoming16": [
+            0,
+            -6495590646216,
+            -627509738004,
+            0,
+            0
+          ],
+          "eta": 0.0020419511211942363,
+          "fraction_full": 0.0003125120660131961,
+          "fraction_core": 0.001116228638720842
+        },
+        {
+          "label": 13849,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 502.5,
+          "detuning": 61.633764314805944,
+          "amplitude_integer": 2362727695,
+          "amplitude": 6.45280340168328e-05,
+          "residual_per_configuration": -0.000673117460760728,
+          "H16_integer": 16272005074761,
+          "incoming16": [
+            0,
+            -2526042765342,
+            -198282827697,
+            0,
+            0
+          ],
+          "eta": 0.001903863684155922,
+          "fraction_full": 0.00027167383016342986,
+          "fraction_core": 0.0009703628838657306
+        },
+        {
+          "label": 23261,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": -2306712029,
+          "amplitude": -6.299820016895743e-05,
+          "residual_per_configuration": 0.0006274338537837867,
+          "H16_integer": -15903642088200,
+          "incoming16": [
+            0,
+            2620078274412,
+            188327616636,
+            0,
+            0
+          ],
+          "eta": 0.001774650931026097,
+          "fraction_full": 0.00023604890408222303,
+          "fraction_core": 0.000843117996167612
+        },
+        {
+          "label": 3364,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 30611758361,
+          "amplitude": 0.0008360322643247612,
+          "residual_per_configuration": -0.0008400697781752465,
+          "H16_integer": 215438897316444,
+          "incoming16": [
+            0,
+            -12872607119226,
+            -869115324426,
+            -1509591248400,
+            0
+          ],
+          "eta": 0.001680139556350493,
+          "fraction_full": 0.00021157620325390911,
+          "fraction_core": 0.0007557065567313576
+        },
+        {
+          "label": 269,
+          "level": 2,
+          "multiplicity": 2,
+          "diagonal": 462.0,
+          "detuning": 21.133764314805944,
+          "amplitude_integer": 28105981281,
+          "amplitude": 0.0007675974341075449,
+          "residual_per_configuration": -0.0010997038527105435,
+          "H16_integer": 197611390979190,
+          "incoming16": [
+            0,
+            -9733933426584,
+            609141755160,
+            -1023230978538,
+            0
+          ],
+          "eta": 0.0015552161030971954,
+          "fraction_full": 0.00018128321502950008,
+          "fraction_core": 0.000647506251252302
+        },
+        {
+          "label": 13753,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 457.5,
+          "detuning": 16.633764314805944,
+          "amplitude_integer": 25540462170,
+          "amplitude": 0.0006975309999535902,
+          "residual_per_configuration": -0.0004402095254584562,
+          "H16_integer": 179900942602740,
+          "incoming16": [
+            0,
+            -5714551001847,
+            -138644025963,
+            -1202045453850,
+            0
+          ],
+          "eta": 0.001245100562378346,
+          "fraction_full": 0.0001161943376080006,
+          "fraction_core": 0.0004150222068218376
+        },
+        {
+          "label": 20704,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 457.5,
+          "detuning": 16.633764314805944,
+          "amplitude_integer": -25813514360,
+          "amplitude": -0.000704988279538528,
+          "residual_per_configuration": 0.0004373746694658866,
+          "H16_integer": -181828675256898,
+          "incoming16": [
+            0,
+            5808586510917,
+            99614859933,
+            1218048487452,
+            0
+          ],
+          "eta": 0.0012370823787942128,
+          "fraction_full": 0.000114702622500361,
+          "fraction_core": 0.00040969410814967454
+        },
+        {
+          "label": 3824,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 17647304493,
+          "amplitude": 0.000481962380616066,
+          "residual_per_configuration": -0.0005012010590249173,
+          "H16_integer": 124187983408962,
+          "incoming16": [
+            0,
+            -8114762036400,
+            -9183991422,
+            -678157222464,
+            0
+          ],
+          "eta": 0.0010024021180498346,
+          "fraction_full": 7.531128489471108e-05,
+          "fraction_core": 0.0002689963753744828
+        },
+        {
+          "label": 7347,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 475.5,
+          "detuning": 34.633764314805944,
+          "amplitude_integer": -1187731432,
+          "amplitude": -3.24379209712347e-05,
+          "residual_per_configuration": 0.0004969946225081474,
+          "H16_integer": -8086927480695,
+          "incoming16": [
+            0,
+            949162858323,
+            170395638,
+            0,
+            0
+          ],
+          "eta": 0.0009939892450162948,
+          "fraction_full": 7.405245768150221e-05,
+          "fraction_core": 0.0002645001042240257
+        },
+        {
+          "label": 43489,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 547.5,
+          "detuning": 106.63376431480594,
+          "amplitude_integer": 26677219133,
+          "amplitude": 0.000728576766307692,
+          "residual_per_configuration": -0.00016824690904757386,
+          "H16_integer": 188078795667129,
+          "incoming16": [
+            0,
+            -43361894653908,
+            -920392884654,
+            -1331356399389,
+            0
+          ],
+          "eta": 0.0006729876361902954,
+          "fraction_full": 3.394613055983124e-05,
+          "fraction_core": 0.00012124857637669705
+        },
+        {
+          "label": 7365,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 453.0,
+          "detuning": 12.133764314805944,
+          "amplitude_integer": -2453428853,
+          "amplitude": -6.700515714074409e-05,
+          "residual_per_configuration": 0.0003352184828825686,
+          "H16_integer": -17109755887530,
+          "incoming16": [
+            0,
+            570685312014,
+            -170395638,
+            102056602488,
+            124920150
+          ],
+          "eta": 0.0006704369657651371,
+          "fraction_full": 3.368930174378179e-05,
+          "fraction_core": 0.00012033123682120273
+        },
+        {
+          "label": 1823,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 15757340925,
+          "amplitude": 0.0004303459232204207,
+          "residual_per_configuration": -0.0002370275801082367,
+          "H16_integer": 111011211028329,
+          "incoming16": [
+            0,
+            -11149275068094,
+            -356374593612,
+            -768574707165,
+            0
+          ],
+          "eta": 0.0006704152368910871,
+          "fraction_full": 3.368711803742537e-05,
+          "fraction_core": 0.0001203234370725252
+        },
+        {
+          "label": 57855,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 547.5,
+          "detuning": 106.63376431480594,
+          "amplitude_integer": 25860404728,
+          "amplitude": 0.0007062688940028054,
+          "residual_per_configuration": -0.00016208394795825864,
+          "H16_integer": 182320711956024,
+          "incoming16": [
+            0,
+            -41996635315764,
+            -926412777384,
+            -1293385368108,
+            0
+          ],
+          "eta": 0.0006483357918330345,
+          "fraction_full": 3.150475462997592e-05,
+          "fraction_core": 0.00011252848513173001
+        },
+        {
+          "label": 20656,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 493.5,
+          "detuning": 52.633764314805944,
+          "amplitude_integer": -7407424124,
+          "amplitude": -0.0002023028370396191,
+          "residual_per_configuration": 0.0001732836606078599,
+          "H16_integer": -52149413085780,
+          "incoming16": [
+            0,
+            5808586510917,
+            178156746651,
+            352864539756,
+            0
+          ],
+          "eta": 0.0004901202059385838,
+          "fraction_full": 1.8004510589005394e-05,
+          "fraction_core": 6.430839807878603e-05
+        },
+        {
+          "label": 21389,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 466.5,
+          "detuning": 25.633764314805944,
+          "amplitude_integer": -9685860600,
+          "amplitude": -0.0002645288086315425,
+          "residual_per_configuration": 0.00016662032626785125,
+          "H16_integer": -68225088188049,
+          "incoming16": [
+            0,
+            3429663969504,
+            185747213697,
+            454764147150,
+            0
+          ],
+          "eta": 0.00047127345035005057,
+          "fraction_full": 1.6646466227971512e-05,
+          "fraction_core": 5.945774374156965e-05
+        },
+        {
+          "label": 3400,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 489.0,
+          "detuning": 48.133764314805944,
+          "amplitude_integer": 19852171199,
+          "amplitude": 0.0005421791013615136,
+          "residual_per_configuration": -0.00023539634549817417,
+          "H16_integer": 139896525223146,
+          "incoming16": [
+            0,
+            -12872607119226,
+            -1560232105224,
+            -994023013380,
+            0
+          ],
+          "eta": 0.00047079269099634834,
+          "fraction_full": 1.661252049084376e-05,
+          "fraction_core": 5.933649657045119e-05
+        },
+        {
+          "label": 2578,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 13193672162,
+          "amplitude": 0.00036033002359016066,
+          "residual_per_configuration": -0.0001611137558041017,
+          "H16_integer": 92971925064654,
+          "incoming16": [
+            0,
+            -11149076860110,
+            -357462722694,
+            -648715139358,
+            0
+          ],
+          "eta": 0.00045569851708605517,
+          "fraction_full": 1.5564362480077735e-05,
+          "fraction_core": 5.559269235691306e-05
+        },
+        {
+          "label": 5060,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 12948021479,
+          "amplitude": 0.0003536211016680844,
+          "residual_per_configuration": -0.00016070494807451417,
+          "H16_integer": 91239379093470,
+          "incoming16": [
+            0,
+            -10931838776076,
+            -359915513574,
+            -638701761552,
+            0
+          ],
+          "eta": 0.00045454223421488387,
+          "fraction_full": 1.5485477108963633e-05,
+          "fraction_core": 5.53109300827807e-05
+        },
+        {
+          "label": 13705,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 471.0,
+          "detuning": 30.133764314805944,
+          "amplitude_integer": 13424170562,
+          "amplitude": 0.0003666251242179228,
+          "residual_per_configuration": -0.0001592557387066682,
+          "H16_integer": 94598916971961,
+          "incoming16": [
+            0,
+            -5714551001847,
+            -206990595009,
+            -644090786415,
+            0
+          ],
+          "eta": 0.00045044325112943205,
+          "fraction_full": 1.5207445709359823e-05,
+          "fraction_core": 5.43178592722338e-05
+        },
+        {
+          "label": 2119,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 498.0,
+          "detuning": 57.133764314805944,
+          "amplitude_integer": 13148766958,
+          "amplitude": 0.0003591036255852713,
+          "residual_per_configuration": -0.00015648077673781913,
+          "H16_integer": 92657884275855,
+          "incoming16": [
+            0,
+            -11149275068094,
+            -318278138802,
+            -643937638593,
+            0
+          ],
+          "eta": 0.00044259447342660026,
+          "fraction_full": 1.4682096672924182e-05,
+          "fraction_core": 5.244142087651086e-05
+        },
+        {
+          "label": 1337,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 11290287203,
+          "amplitude": 0.0003083470169824187,
+          "residual_per_configuration": -0.00013385629216520895,
+          "H16_integer": 79561683214170,
+          "incoming16": [
+            0,
+            -11149275068094,
+            -315247740486,
+            -560603767986,
+            0
+          ],
+          "eta": 0.00037860276757802785,
+          "fraction_full": 1.074344771457446e-05,
+          "fraction_core": 3.83733792125057e-05
+        },
+        {
+          "label": 51947,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 522.75,
+          "detuning": 81.88376431480594,
+          "amplitude_integer": -4232649710,
+          "amplitude": -0.00011559714013857931,
+          "residual_per_configuration": 9.07328029154645e-05,
+          "H16_integer": -29803361849856,
+          "incoming16": [
+            0,
+            5355632415471,
+            38245654572,
+            193565214084,
+            11077040457
+          ],
+          "eta": 0.000362931211661858,
+          "fraction_full": 9.872445460395928e-06,
+          "fraction_core": 3.526233882002552e-05
+        },
+        {
+          "label": 24673,
+          "level": 2,
+          "multiplicity": 4,
+          "diagonal": 511.5,
+          "detuning": 70.63376431480594,
+          "amplitude_integer": -746124142,
+          "amplitude": -2.0377263159712607e-05,
+          "residual_per_configuration": 0.00018109993077141087,
+          "H16_integer": -5156957971350,
+          "incoming16": [
+            0,
+            949162858323,
+            159148455,
+            0,
+            0
+          ],
+          "eta": 0.0003621998615428217,
+          "fraction_full": 9.83269721538343e-06,
+          "fraction_core": 3.512036628761146e-05
+        },
+        {
+          "label": 2819,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 507.0,
+          "detuning": 66.13376431480594,
+          "amplitude_integer": 11292606072,
+          "amplitude": 0.000308410347199451,
+          "residual_per_configuration": -0.00012100307531486213,
+          "H16_integer": 79585570226979,
+          "incoming16": [
+            0,
+            -11149076860110,
+            -315950045592,
+            -555023323383,
+            0
+          ],
+          "eta": 0.0003422483803982621,
+          "fraction_full": 8.779280179179857e-06,
+          "fraction_core": 3.135777791997638e-05
+        },
+        {
+          "label": 11881,
+          "level": 2,
+          "multiplicity": 8,
+          "diagonal": 493.5,
+          "detuning": 52.633764314805944,
+          "amplitude_integer": 4371031490,
+          "amplitude": 0.00011937646021259651,
+          "residual_per_configuration": -0.00011953758738444229,
+          "H16_integer": 30762612284994,
+          "incoming16": [
+            0,
+            -3335628460434,
+            -206928107766,
+            -208495791846,
+            0
+          ],
+          "eta": 0.00033810335458487456,
+          "fraction_full": 8.567913345293435e-06,
+          "fraction_core": 3.060281918743959e-05
+        },
+        {
+          "label": 43553,
+          "level": 2,
+          "multiplicity": 16,
+          "diagonal": 565.5,
+          "detuning": 124.63376431480594,
+          "amplitude_integer": 9421232181,
+          "amplitude": 0.00025730158915162157,
+          "residual_per_configuration": -8.313430905063497e-05,
+          "H16_integer": 66407346575562,
+          "incoming16": [
+            0,
+            -17853828761868,
+            -509101474878,
+            -473031961380,
+            0
+          ],
+          "eta": 0.00033253723620253983,
+          "fraction_full": 8.288132240673292e-06,
+          "fraction_core": 2.960349879148161e-05
+        }
+      ]
+    }
+  },
+  "by_diagonal": [
+    {
+      "diagonal": 444.0,
+      "detuning": 3.133764314805944,
+      "eta": 0.05986007536801065,
+      "fraction_full": 0.26856574873889516,
+      "fraction_core": 0.9592614581134352
+    },
+    {
+      "diagonal": 453.0,
+      "detuning": 12.133764314805944,
+      "eta": 0.008920401556911983,
+      "fraction_full": 0.005964099985384263,
+      "fraction_core": 0.02130253494788057
+    },
+    {
+      "diagonal": 507.0,
+      "detuning": 66.13376431480594,
+      "eta": 0.0028887760257466388,
+      "fraction_full": 0.0006254662039846149,
+      "fraction_core": 0.002234036267291384
+    },
+    {
+      "diagonal": 462.0,
+      "detuning": 21.133764314805944,
+      "eta": 0.002799401191196716,
+      "fraction_full": 0.0005873627385850895,
+      "fraction_core": 0.0020979385483903064
+    },
+    {
+      "diagonal": 561.0,
+      "detuning": 120.13376431480594,
+      "eta": 0.0024042795056842,
+      "fraction_full": 0.0004332574256673975,
+      "fraction_core": 0.0015475061575638313
+    },
+    {
+      "diagonal": 471.0,
+      "detuning": 30.133764314805944,
+      "eta": 0.002389685703155702,
+      "fraction_full": 0.00042801370620160895,
+      "fraction_core": 0.0015287766732408677
+    },
+    {
+      "diagonal": 624.0,
+      "detuning": 183.13376431480594,
+      "eta": 0.0023782125607483334,
+      "fraction_full": 0.00042391369097036577,
+      "fraction_core": 0.0015141322645347026
+    },
+    {
+      "diagonal": 502.5,
+      "detuning": 61.633764314805944,
+      "eta": 0.0019425748637020453,
+      "fraction_full": 0.0002828340129817841,
+      "fraction_core": 0.0010102247549100352
+    },
+    {
+      "diagonal": 525.0,
+      "detuning": 84.13376431480594,
+      "eta": 0.0018470387825495049,
+      "fraction_full": 0.00025569847324577796,
+      "fraction_core": 0.000913302204152592
+    },
+    {
+      "diagonal": 660.0,
+      "detuning": 219.13376431480594,
+      "eta": 0.0017640631896187785,
+      "fraction_full": 0.00023324072428482727,
+      "fraction_core": 0.0008330877571675023
+    },
+    {
+      "diagonal": 457.5,
+      "detuning": 16.633764314805944,
+      "eta": 0.0017551775472464377,
+      "fraction_full": 0.00023089696010836162,
+      "fraction_core": 0.0008247163149715122
+    },
+    {
+      "diagonal": 633.0,
+      "detuning": 192.13376431480594,
+      "eta": 0.0012425927388994772,
+      "fraction_full": 0.0001157267425562197,
+      "fraction_core": 0.0004133520537465322
+    },
+    {
+      "diagonal": 516.0,
+      "detuning": 75.13376431480594,
+      "eta": 0.0011058444163134441,
+      "fraction_full": 9.165668900097507e-05,
+      "fraction_core": 0.0003273787873166403
+    },
+    {
+      "diagonal": 543.0,
+      "detuning": 102.13376431480594,
+      "eta": 0.0010768561520621595,
+      "fraction_full": 8.691435127483889e-05,
+      "fraction_core": 0.0003104401351489638
+    },
+    {
+      "diagonal": 579.0,
+      "detuning": 138.13376431480594,
+      "eta": 0.0010708265858885473,
+      "fraction_full": 8.594376912854425e-05,
+      "fraction_core": 0.0003069734159219389
+    },
+    {
+      "diagonal": 588.0,
+      "detuning": 147.13376431480594,
+      "eta": 0.001060865001538208,
+      "fraction_full": 8.435218758626882e-05,
+      "fraction_core": 0.00030128861494445504
+    },
+    {
+      "diagonal": 547.5,
+      "detuning": 106.63376431480594,
+      "eta": 0.0010142941617202058,
+      "fraction_full": 7.710880227564302e-05,
+      "fraction_core": 0.00027541673668978
+    },
+    {
+      "diagonal": 475.5,
+      "detuning": 34.633764314805944,
+      "eta": 0.0009939892450162948,
+      "fraction_full": 7.405245768150221e-05,
+      "fraction_core": 0.0002645001042240257
+    },
+    {
+      "diagonal": 498.0,
+      "detuning": 57.133764314805944,
+      "eta": 0.000963225255786817,
+      "fraction_full": 6.953954239491091e-05,
+      "fraction_core": 0.0002483809016880136
+    },
+    {
+      "diagonal": 678.0,
+      "detuning": 237.13376431480594,
+      "eta": 0.0009516157064119711,
+      "fraction_full": 6.787335372032088e-05,
+      "fraction_core": 0.00024242961942292762
+    }
+  ]
+}

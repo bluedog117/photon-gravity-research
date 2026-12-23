@@ -1,0 +1,240 @@
+{
+  "parameters": {
+    "n_G": 3,
+    "lattice": [
+      4,
+      4,
+      4
+    ],
+    "periodic": true,
+    "tilde_U1": 1,
+    "tilde_U2": 1,
+    "tilde_J": 1,
+    "tilde_g": 1
+  },
+  "momenta_in_units_of_pi": {
+    "Gamma": [
+      0,
+      0,
+      0
+    ],
+    "R": [
+      1,
+      1,
+      1
+    ],
+    "Kstar": [
+      1,
+      1,
+      0.5
+    ]
+  },
+  "model": {
+    "2": {
+      "sites": 8,
+      "trits": 48,
+      "directed_hops": 160,
+      "rank": 35,
+      "curvature_labels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_translated_curvature_labels": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_constraint_curvature_error": 0,
+      "constant16": 672
+    },
+    "4": {
+      "sites": 64,
+      "trits": 384,
+      "directed_hops": 1280,
+      "rank": 315,
+      "curvature_labels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_translated_curvature_labels": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_constraint_curvature_error": 0,
+      "constant16": 5376
+    }
+  },
+  "shells": {
+    "2": {
+      "L": 2,
+      "A1": 161,
+      "A1_orbits": 21,
+      "A2": 12685,
+      "A2_orbits": 1661,
+      "A3": 651201,
+      "A3_orbits": 81498,
+      "full_action_orbit_edges": 254468,
+      "raw_inner_hops": 91680
+    },
+    "4": {
+      "L": 4,
+      "A1": 1281,
+      "A1_orbits": 21,
+      "A2": 818561,
+      "A2_orbits": 12861,
+      "A3": 347891329,
+      "A3_orbits": 5435873,
+      "full_action_orbit_edges": 16372844,
+      "raw_inner_hops": 5887488
+    }
+  },
+  "rows": [
+    {
+      "level": 1,
+      "momentum": "Gamma",
+      "channel": "ground",
+      "dimension": 5,
+      "energy": 333.2584020573346,
+      "relative_to_same_level_Gamma": 0.0,
+      "normalized_trial_fraction": null,
+      "internal_residual": 5.642491024320008e-14,
+      "full_residual": 3.941954777197005,
+      "integer_trial_full_residual": 3.9419547777309547,
+      "integer_trial_window_weight_lower": 0.0
+    },
+    {
+      "level": 1,
+      "momentum": "R",
+      "channel": "plus",
+      "dimension": 175,
+      "energy": 384.9090479620894,
+      "relative_to_same_level_Gamma": 51.65064590475481,
+      "normalized_trial_fraction": 0.9995394802828228,
+      "internal_residual": 4.981387425823636e-13,
+      "full_residual": 4.089967021263452,
+      "integer_trial_full_residual": 4.089967021817459,
+      "integer_trial_window_weight_lower": 0.0
+    },
+    {
+      "level": 1,
+      "momentum": "Kstar",
+      "channel": "plus",
+      "dimension": 175,
+      "energy": 384.9090479620894,
+      "relative_to_same_level_Gamma": 51.65064590475481,
+      "normalized_trial_fraction": 0.9995394802828228,
+      "internal_residual": 4.981387425823636e-13,
+      "full_residual": 4.089967021263452,
+      "integer_trial_full_residual": 4.089967021817459,
+      "integer_trial_window_weight_lower": 0.0
+    },
+    {
+      "level": 1,
+      "momentum": "R",
+      "channel": "cross",
+      "dimension": 165,
+      "energy": 440.9766281479581,
+      "relative_to_same_level_Gamma": 107.71822609062349,
+      "normalized_trial_fraction": 0.9949229306320986,
+      "internal_residual": 2.428298147671405e-13,
+      "full_residual": 4.532554902000309,
+      "integer_trial_full_residual": 4.532554901482778,
+      "integer_trial_window_weight_lower": 0.0
+    },
+    {
+      "level": 1,
+      "momentum": "Kstar",
+      "channel": "cross",
+      "dimension": 165,
+      "energy": 440.9766281479581,
+      "relative_to_same_level_Gamma": 107.71822609062349,
+      "normalized_trial_fraction": 0.9949229306320986,
+      "internal_residual": 2.428298147671405e-13,
+      "full_residual": 4.532554902000309,
+      "integer_trial_full_residual": 4.532554901482778,
+      "integer_trial_window_weight_lower": 0.0
+    },
+    {
+      "level": 2,
+      "momentum": "Gamma",
+      "channel": "ground",
+      "dimension": 375,
+      "energy": 333.19292295857787,
+      "relative_to_same_level_Gamma": 0.0,
+      "normalized_trial_fraction": null,
+      "internal_residual": 1.430461850059294e-13,
+      "full_residual": 0.5453315480527153,
+      "integer_trial_full_residual": 0.5453315862588466,
+      "integer_trial_window_weight_lower": 0.92565336
+    },
+    {
+      "level": 2,
+      "momentum": "R",
+      "channel": "plus",
+      "dimension": 62373,
+      "energy": 384.83551953631866,
+      "relative_to_same_level_Gamma": 51.64259657774079,
+      "normalized_trial_fraction": 0.99946171364873,
+      "internal_residual": 1.1991898634925652e-12,
+      "full_residual": 0.5898279100240776,
+      "integer_trial_full_residual": 0.5898279084247392,
+      "integer_trial_window_weight_lower": 0.89950866
+    },
+    {
+      "level": 2,
+      "momentum": "Kstar",
+      "channel": "plus",
+      "dimension": 62373,
+      "energy": 384.83551953631866,
+      "relative_to_same_level_Gamma": 51.64259657774079,
+      "normalized_trial_fraction": 0.99946171364873,
+      "internal_residual": 1.1991898634925652e-12,
+      "full_residual": 0.5898279100240776,
+      "integer_trial_full_residual": 0.5898279084247392,
+      "integer_trial_window_weight_lower": 0.89950866
+    },
+    {
+      "level": 2,
+      "momentum": "R",
+      "channel": "cross",
+      "dimension": 61932,
+      "energy": 440.8673699635346,
+      "relative_to_same_level_Gamma": 107.67444700495673,
+      "normalized_trial_fraction": 0.9905130179826958,
+      "internal_residual": 6.346087161714643e-13,
+      "full_residual": 0.8964021189484693,
+      "integer_trial_full_residual": 0.896402118163502,
+      "integer_trial_window_weight_lower": 0.71576171
+    },
+    {
+      "level": 2,
+      "momentum": "Kstar",
+      "channel": "cross",
+      "dimension": 61932,
+      "energy": 440.8673699635346,
+      "relative_to_same_level_Gamma": 107.67444700495673,
+      "normalized_trial_fraction": 0.9905130179826958,
+      "internal_residual": 6.346087161714643e-13,
+      "full_residual": 0.8964021189484693,
+      "integer_trial_full_residual": 0.896402118163502,
+      "integer_trial_window_weight_lower": 0.71576171
+    }
+  ],
+  "window_halfwidth": 2,
+  "interpretation": "Same-level Gamma variational reference. Window weights refer to the integer trial source. Momentum copies are related by exact disjoint support at levels one and two."
+}

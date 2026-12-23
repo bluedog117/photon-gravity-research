@@ -1,0 +1,66 @@
+{
+  "stage": "repeat",
+  "energy": 440.8661053282523,
+  "energy_exact": "394038511383610826311974632589/893782730451062077331900846",
+  "full_residual": 0.1314001888837279,
+  "full_residual_squared_exact": "55171639322200862453958689163105229451380361819863047/3195390277010223559831247624245395436079169822302062864",
+  "decrease_vs_round65": 0.19725881112058807,
+  "components": {
+    "through_third": 0.08949579313477106,
+    "fourth": 0.09579776971800612,
+    "fifth": 0.008905052886620461
+  },
+  "energy_above_round65_reference": 107.67405016368467,
+  "moments": {
+    "norm": "1340674095676593115997851269",
+    "first16": "9456924273206659831487391182136",
+    "second256": "66707803889316838619466902250335856"
+  },
+  "delta": {
+    "norm": "551157182510119815031701",
+    "mixed_first": "24118372226456157232166904",
+    "own_first": "2226023509965427660113426",
+    "mixed_low_second": "-324159672561457775281047168",
+    "mixed_fourth_second": "-2956072087467738780009315336",
+    "own_low_second": "328708416392750283518303436",
+    "own_fourth_second": "2914827165106050292355003016",
+    "own_fifth_second": "27216745325811277884579312",
+    "shift": 7054,
+    "overlap": "-513752891541256676432496",
+    "norm_low": "551027175410132822301282",
+    "mixed_first_low": "24304960681176566683787868",
+    "own_first_low": "2046805274143045374451752"
+  },
+  "count_classes": 313168,
+  "count_core": 12,
+  "count_third": 4406,
+  "count_fourth": 308750,
+  "count_new_configs_per_center": 4484984,
+  "count_varied_per_center": 4533190,
+  "nonzero_increment": 313168,
+  "max_integer_increment": 442642034228,
+  "fourth_mass_selected": 0.4845618569396652,
+  "graph": {
+    "reduced_targets": [
+      328283,
+      2486269,
+      235098387
+    ],
+    "raw_targets": [
+      4490429,
+      36298144,
+      3694661648
+    ],
+    "direct_checks": 576,
+    "weighted_hermitian_entries": 2552510,
+    "nonfree_targets": 8773826,
+    "hash_split_count": 411301
+  },
+  "coefficient_hash": "742883544f75bfed7c1fa8dc17ae502b9482c99f14f415656159d5b627bc88f4",
+  "basis_hash": "1f7a8ee2e2b1fcb6c6791b6c4685c65da5fed6a1a115b61b59740effcac97d13",
+  "solver": {
+    "iterations": 61,
+    "final_preconditioned_relative_error": 8.777036715213794e-10,
+    "relative_integer_vs_float_gain_discrepancy": 5.5644822083422696e-11
+  }
+}

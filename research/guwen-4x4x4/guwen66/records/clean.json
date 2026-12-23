@@ -1,0 +1,29 @@
+{
+  "reused_parent_work_dirs": [
+    62,
+    64,
+    65
+  ],
+  "threads": 6,
+  "stages": {
+    "trial": {
+      "independent_vector_sha256": "07b422269f8ac0bacfe97d81e5f44ca31ed162044b48a7ae06dbc9189693e943",
+      "matched_integer_moments": true,
+      "matched_graph": true,
+      "matched_basis": true
+    },
+    "full": {
+      "independent_vector_sha256": "9ea68579a2edc02432efc9c8eedd04619084049580fdffbad7b89692ee0b5ce6",
+      "matched_integer_moments": true,
+      "matched_graph": true,
+      "matched_basis": true
+    },
+    "joint": {
+      "independent_vector_sha256": "160ebbc4a0732ad547f350eec3a89c6919f8881dda479b662ffdd8d57bad47c2",
+      "matched_integer_moments": true,
+      "matched_graph": true,
+      "matched_basis": true
+    }
+  },
+  "exact_checks_file_sha256": "1711893a78bc680d1b51c8b725e82418e0f2c82a5db9aefebf9404d99666f84b"
+}

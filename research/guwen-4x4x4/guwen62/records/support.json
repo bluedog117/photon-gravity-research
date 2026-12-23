@@ -1,0 +1,24 @@
+{
+  "plus": {
+    "radius_upper_exact": "58998672069811/100000000000000",
+    "total_energy_outward": [
+      384.245532,
+      385.425507
+    ],
+    "relative_to_true_global_ground_outward": [
+      51.052609,
+      67.272423
+    ]
+  },
+  "cross": {
+    "radius_upper_exact": "450342344628699/500000000000000",
+    "total_energy_outward": [
+      439.966685,
+      441.768055
+    ],
+    "relative_to_true_global_ground_outward": [
+      106.773762,
+      123.614971
+    ]
+  }
+}

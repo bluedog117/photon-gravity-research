@@ -1,0 +1,17 @@
+{
+  "local_rank": 9,
+  "local_dimension": 19683,
+  "terms_per_cell": 10,
+  "dropped_nonnegative_conserved_forms": 0,
+  "projected_unsigned_forms": 40,
+  "local_lower": "-77531905423/278033582040",
+  "global_lower_exact": "11057155202296/34754197755",
+  "global_lower_display": 318.15308413226813,
+  "maximum_integer_row_sum": 16155,
+  "positive_witness_min": 2103186393,
+  "integer_matrix_scale_16H": 15,
+  "global_upper_exact": "201512912244012209225367/604793494575705817336",
+  "global_upper_display": 333.1929229585778,
+  "upper_trial_integer_max": 68719476736,
+  "upper_trial_orbits": 375
+}

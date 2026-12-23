@@ -1,0 +1,1 @@
+classes 3514 physical 38448 neighbors 5 ordered_hops 1638400 distinct_differences 818561 ordered_pairs 675531360 nnz 18854 Hermitian 1 correction0_equal 1 correction1_equal 1

@@ -1,0 +1,22 @@
+{
+  "cutoff": 800000000,
+  "parents": 104989,
+  "proposals": 16625408,
+  "outside_old": 10150471,
+  "distinct": 5626358,
+  "tested": 1901831,
+  "selected": 1900000,
+  "pool_weight": "573095148291976217910332616",
+  "selected_weight": "298581853784372701707019320",
+  "excluded_weight": "1772018969353412661797976",
+  "extra_fourth_physical": 30181200,
+  "extra_third": 65926,
+  "extra_third_physical": 1000000,
+  "dimension": 4194112,
+  "cut": 4128186,
+  "basis_sha256": "ecaa3f0127828c1aee74485211e189b406c8dd6b66896ed710c33c356ee18f9e",
+  "old_sha256": "b34928f16a2b8a285500889c415fa2cac82ef1f81995b52f8d5c626a8d02aa23",
+  "add3_sha256": "ba25494e7b5f758b9497df91b282570d4ffc048d9e8f3cedada745dfb34b31dc",
+  "add3map_sha256": "15f22cd78665bc4978809d3619e79cbef0775eb18d2544d5cb99f234317d927f",
+  "added4_sha256": "a7e7675efe40da452e082b8678797f1c29768d9b46a1cf826885b695b813d378"
+}

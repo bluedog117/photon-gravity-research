@@ -1,0 +1,65 @@
+{
+  "60000": {
+    "file": "b60000-witness.npz",
+    "sha256": "93aaeec6ce301d76e512cd290fde6210917b2554bb7875e805ed962f8f9e1e19",
+    "channels": {
+      "ground": {
+        "dimension": 1179,
+        "raw_sha256": "80f600fea48f4b1a270fd880eb0494e65d07f181e389d81a60e50c60b2dd5e70",
+        "labels_sha256": "31c11fba029664446b4823c87fc200f8771b8e53ae8bf77ff2139e052739ca05"
+      },
+      "plus": {
+        "dimension": 314433,
+        "raw_sha256": "e0ad64a8b3f7b781c2711002bec230589d78d0cc6c0e454447e1a56731c663fb",
+        "labels_sha256": "262647ea4a3faa56a603d62287b6a2a853dd129d03c8b6805e26d855125a8c64"
+      },
+      "cross": {
+        "dimension": 310165,
+        "raw_sha256": "6ce817bf29f2eb4a1691b034ccc45d5e01034329cd4949833e0de0d13fdede23",
+        "labels_sha256": "044afb3cb169a5ce6067a95e35e1c6c7f26d351981e7e325b7c1dfd30987f325"
+      }
+    }
+  },
+  "300000": {
+    "file": "b300000-witness.npz",
+    "sha256": "d584aebb2f07462afca6f06872e7aa3daa280fd2a58c500e62999cd59d68b933",
+    "channels": {
+      "ground": {
+        "dimension": 4500,
+        "raw_sha256": "f567f1a6431aaeca0d90baceecb3258f0cbacc1b8f0dac66f0acfb4bc9622c7b",
+        "labels_sha256": "7a9b96e2d15b7a6d22c600737ab44ab9635dcf94eb5024cbf3ef12309d3baa42"
+      },
+      "plus": {
+        "dimension": 1376129,
+        "raw_sha256": "880203bf19d0725f01bc92bd31b89cf0b3d869d8feff99a3ea7f9808c2edb05c",
+        "labels_sha256": "65ba3bc1e539073661b624d0ffe68eb397bb325f6cd4f7d93d78a00658b73121"
+      },
+      "cross": {
+        "dimension": 1314704,
+        "raw_sha256": "be0123fee58c806f6680dcb57022886f704126d8748db89015d5688a85080bec",
+        "labels_sha256": "b4e98254172f667fb1e43add4fbe22410f9c65841f06b2613c43552b00374c9b"
+      }
+    }
+  },
+  "1500000": {
+    "file": "b1500000-witness.npz",
+    "sha256": "ac99dcdf55cf4ee4a34f6146730a0fcde01a09220f438cab78877a9671c2aa34",
+    "channels": {
+      "ground": {
+        "dimension": 19905,
+        "raw_sha256": "51145c2024eb4817bb6cf46af447353eaf7b1dbfd51884b9744f5dac8a6b3765",
+        "labels_sha256": "009788174499a56b7f7684c20f4b2d4435d84d76f9e193deda83447436010232"
+      },
+      "plus": {
+        "dimension": 6203103,
+        "raw_sha256": "73ffdf70c0cc0cb34169444521c0578c248f16b62d65c3f19352cf8a6f5df747",
+        "labels_sha256": "b0decf290339fce7f966a060a205c366b69e3194cb89ff5952e78009ae23e2d9"
+      },
+      "cross": {
+        "dimension": 6419611,
+        "raw_sha256": "5242abc7a962cfacbc11507fd5b7fcd2c80e62e0489e30cb98c503ce9555c28a",
+        "labels_sha256": "47e3a8289f72d5aa9200bc71be56ff6e08569d7510fd880253173fed9f26e291"
+      }
+    }
+  }
+}

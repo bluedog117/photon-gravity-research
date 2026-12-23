@@ -1,0 +1,155 @@
+{
+  "2": {
+    "model": {
+      "clock_grid_fourier_samples": 32,
+      "fourier_error": 1.4546887564889487e-14,
+      "cos_diagonal_samples_per_center": 192,
+      "cosine_diagonal_error": 1.1368683772161603e-13,
+      "reverse_hop_mismatches": 0,
+      "curvature_charge_error": 0,
+      "two_site_folded_stencils_match": true
+    },
+    "projectors": {
+      "Gamma": {
+        "dimension": 1661,
+        "orthonormal_error": 2.220446049250313e-16,
+        "intertwining_error": 2.842170943040401e-14,
+        "hermiticity_error": 0.0,
+        "translation_errors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "energy": 41.61365083802462
+      },
+      "R": {
+        "dimension": 1568,
+        "orthonormal_error": 1.1102230246251565e-16,
+        "intertwining_error": 2.842170943040401e-14,
+        "hermiticity_error": 0.0,
+        "translation_errors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "energy": 91.12357475431641
+      }
+    },
+    "raw_full_check": {
+      "direct_raw_rows_checked": 30,
+      "states": {
+        "R.selected": {
+          "norm_squared": 0.9999999999999993,
+          "internal_norm": 2.035125435663731e-13,
+          "anchored_outside_squared": 45.98406260433514,
+          "cross_orientation_inner": 0,
+          "shared_raw_targets_per_pair": 0,
+          "polarized_outside_norm": 6.781154960943979,
+          "full_residual": 6.781154960943979
+        }
+      }
+    }
+  },
+  "4": {
+    "model": {
+      "clock_grid_fourier_samples": 32,
+      "fourier_error": 6.703246762680666e-14,
+      "cos_diagonal_samples_per_center": 192,
+      "cosine_diagonal_error": 1.1368683772161603e-13,
+      "reverse_hop_mismatches": 0,
+      "curvature_charge_error": 0,
+      "two_site_folded_stencils_match": null
+    },
+    "projectors": {
+      "Gamma": {
+        "dimension": 12861,
+        "orthonormal_error": 1.1102230246251565e-16,
+        "intertwining_error": 2.842170943040401e-14,
+        "hermiticity_error": 0.0,
+        "translation_errors": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "R": {
+        "dimension": 12860,
+        "orthonormal_error": 1.1102230246251565e-16,
+        "intertwining_error": 2.842170943040401e-14,
+        "hermiticity_error": 0.0,
+        "translation_errors": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Kstar": {
+        "dimension": 12780,
+        "orthonormal_error": 1.1102230246251565e-16,
+        "intertwining_error": 2.842170943040401e-14,
+        "hermiticity_error": 0.0,
+        "translation_errors": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "minusKstar": {
+        "dimension": 12780,
+        "orthonormal_error": 1.1102230246251565e-16,
+        "intertwining_error": 2.842170943040401e-14,
+        "hermiticity_error": 0.0,
+        "translation_errors": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conjugate_error": 0.0
+      }
+    }
+  },
+  "probes": {
+    "R_plus": {
+      "adjoint_error": 0.0,
+      "translation_error": 0.0,
+      "norm_squared": 0.5000000000001065,
+      "signed_centers": 256,
+      "source_sample_states": 65
+    },
+    "R_cross": {
+      "adjoint_error": 0.0,
+      "translation_error": 0.0,
+      "norm_squared": 0.4999999999999288,
+      "signed_centers": 128,
+      "source_sample_states": 65
+    },
+    "Kstar_plus": {
+      "adjoint_error": 0.0,
+      "translation_error": 0.0,
+      "norm_squared": 0.5000000000001065,
+      "signed_centers": 256,
+      "source_sample_states": 65
+    },
+    "Kstar_cross": {
+      "adjoint_error": 0.0,
+      "translation_error": 0.0,
+      "norm_squared": 0.4999999999999288,
+      "signed_centers": 128,
+      "source_sample_states": 65
+    }
+  },
+  "groups": {
+    "ground": {
+      "anchored_point_group": 96,
+      "verified_generators": 6
+    },
+    "plus": {
+      "anchored_point_group": 16,
+      "verified_generators": 4
+    },
+    "cross": {
+      "anchored_point_group": 16,
+      "verified_generators": 4
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "meta": [
+    "155057792",
+    "38688",
+    "1121063231527168983266784744",
+    "88169023029196301776117164",
+    "9376572513"
+  ],
+  "eligible_count": 155057792,
+  "excluded_count": 38688,
+  "eligible": {
+    "second256": "1121063231527168983266784744",
+    "eta": 0.057151729028786784,
+    "fraction_of_omitted_third": 0.9270867753510733
+  },
+  "excluded_after_interference": {
+    "second256": "88169023029196301776117164",
+    "eta": 0.01602774165576943,
+    "fraction_of_omitted_third": 0.07291322464892663
+  },
+  "next_magnitude": 9376572513,
+  "sha256_pads": "ec1e4f5026f08770ed6d5893d4ee98665857c36100a8fb307440197038e3e67b",
+  "sha256_magnitudes": "741759fd17615c1d92323d9fe4b8a29eaf9c623f96be39064aa0f7e20536dbd5",
+  "ranked": [
+    {
+      "budget": 1000,
+      "retained": 1000,
+      "minimum_magnitude": 23297649102,
+      "second256": "542898206484912476036424",
+      "eta": 0.0012576897537926162,
+      "fraction_of_omitted_third": 0.00044896106966985197,
+      "fraction_of_eligible": 0.00048427081650456873
+    },
+    {
+      "budget": 10000,
+      "retained": 9992,
+      "minimum_magnitude": 21919140909,
+      "second256": "5003910232698064473436968",
+      "eta": 0.0038182914445965164,
+      "fraction_of_omitted_third": 0.004138088620977005,
+      "fraction_of_eligible": 0.004463539693369022
+    },
+    {
+      "budget": 100000,
+      "retained": 99992,
+      "minimum_magnitude": 18059899914,
+      "second256": "40233660891425048957996448",
+      "eta": 0.01082702388642505,
+      "fraction_of_omitted_third": 0.03327207055536713,
+      "fraction_of_eligible": 0.03588884173519519
+    },
+    {
+      "budget": 500000,
+      "retained": 500000,
+      "minimum_magnitude": 17275490751,
+      "second256": "163138853741520088782296496",
+      "eta": 0.021801833699127967,
+      "fraction_of_omitted_third": 0.13491110010241278,
+      "fraction_of_eligible": 0.14552154522032099
+    },
+    {
+      "budget": 1000000,
+      "retained": 1000000,
+      "minimum_magnitude": 9376572738,
+      "second256": "279356301436959784231210296",
+      "eta": 0.028529460258426398,
+      "fraction_of_omitted_third": 0.23101955838868032,
+      "fraction_of_eligible": 0.2491887108423015
+    }
+  ]
+}

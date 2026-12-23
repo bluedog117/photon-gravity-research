@@ -1,0 +1,315 @@
+{
+  "parameters": {
+    "n_G": 3,
+    "lattice": [
+      4,
+      4,
+      4
+    ],
+    "periodic": true,
+    "tilde_U1": 1,
+    "tilde_U2": 1,
+    "tilde_J": 1,
+    "tilde_g": 1
+  },
+  "momenta_in_units_of_pi": {
+    "Gamma": [
+      0,
+      0,
+      0
+    ],
+    "R": [
+      1,
+      1,
+      1
+    ],
+    "Kstar": [
+      1,
+      1,
+      0.5
+    ]
+  },
+  "selection": {
+    "target_orbits": 300000,
+    "selected_orbits": 300010,
+    "selected_classes": 4125,
+    "extra_raw_before_exclusions": 19200640,
+    "outer_mass_before_exclusions": [
+      0.8094238324043319,
+      0.8180325514346339,
+      0.829558951953186
+    ]
+  },
+  "graph": {
+    "third_to_second": 910222,
+    "third_to_third": 1613458,
+    "third_to_fourth": 381489120,
+    "total": 384012800
+  },
+  "fourth_graph": {
+    "directed_orbit_edges": 381489120,
+    "raw_edges": 24415303680,
+    "raw_targets": 14508051168,
+    "target_orbits": 226692492,
+    "nonfree_target_orbits": 8344,
+    "fingerprint_split_groups": 46846,
+    "direct_pull_checks": 384
+  },
+  "states": {
+    "ground": {
+      "method": "Ritz",
+      "channel": "ground",
+      "momenta": [
+        "Gamma"
+      ],
+      "energy": 333.1922502206544,
+      "energy_exact": "13206609614527269417831730059/39636605010414496576424704",
+      "full_residual": 0.24464487088295667,
+      "full_residual_squared_exact": "94029716690174282366406369072896922819998594675799/1571060456751615574255658348320201880483807381487616",
+      "relative_reduction": 0.5513832424393175,
+      "original_energy": 333.19292295857787,
+      "original_full_residual": 0.5453315480527153,
+      "dimension": 4500,
+      "included_raw_per_center": 20019201,
+      "excluded_raw": 0,
+      "residual_components": {
+        "included": 1.2703677147656592e-08,
+        "omitted_third": 0.2396363848254729,
+        "fourth": 0.04924952707505158,
+        "omitted_third_fraction": 0.9594741717965699,
+        "fourth_fraction": 0.040525828203427386
+      },
+      "moments": {
+        "norm": "1268371360333263890445590528",
+        "first16": "6761784122637961941929845790208",
+        "included_second256": "36047585077248570402302542773255168",
+        "missed_third256": "18646267519711306671232336128",
+        "signed_center_subtraction256": "0",
+        "fourth256": "787572460365493150075302144"
+      },
+      "integer_vector_sha256": "f567f1a6431aaeca0d90baceecb3258f0cbacc1b8f0dac66f0acfb4bc9622c7b",
+      "calculation": {
+        "old_dimension": 375,
+        "new_dimension": 4125,
+        "dimension": 4500,
+        "nnz": 47878,
+        "included_raw": 20019201,
+        "removed_raw": 0,
+        "energy0": 333.1929229585781,
+        "energy": 333.19225022065433,
+        "change": -0.0006727379237645437,
+        "solver_residual": 8.553304896387774e-11,
+        "iterations": 12,
+        "initial_residual_squared_captured": 0.24071171835114663,
+        "hermiticity_error": 8.881784197001252e-16,
+        "parent_overlap_squared": 0.9999980171516208,
+        "third_weight": 1.9429221341685673e-06,
+        "integer_vector_error": 3.65572984510861e-11,
+        "integer_projected_residual": 1.2703677083073198e-08,
+        "restart": {
+          "lowest_restart_energy": 333.19225022065416,
+          "absolute_overlap": 1.0000000000000009,
+          "restart_residual": 2.4221121589523444e-13
+        }
+      },
+      "relative_to_same_stage_Gamma": 0.0
+    },
+    "plus": {
+      "method": "Ritz",
+      "channel": "plus",
+      "momenta": [
+        "R",
+        "Kstar"
+      ],
+      "energy": 384.8346849474703,
+      "energy_exact": "978335774842862817607263935409/2542223487408379316060764378",
+      "full_residual": 0.25957902502142793,
+      "full_residual_squared_exact": "6967654862254147980808000113551696936718767056902742407/103406404158893154351297867322165597732052851290139630144",
+      "relative_reduction": 0.5599071854520558,
+      "original_energy": 384.83551953631866,
+      "original_full_residual": 0.5898279100240776,
+      "dimension": 1376129,
+      "included_raw_per_center": 20019201,
+      "excluded_raw": 0,
+      "residual_components": {
+        "included": 1.2277079483696621e-08,
+        "omitted_third": 0.2534360138933135,
+        "fourth": 0.056137840116477225,
+        "omitted_third_fraction": 0.9532294793176826,
+        "fourth_fraction": 0.04677052068231509
+      },
+      "moments": {
+        "norm": "1271111743704189658030382189",
+        "first16": "7826686198742902540858111483272",
+        "included_second256": "48191685079615017839134935895450368",
+        "missed_third256": "20900677062606072757934264838",
+        "signed_center_subtraction256": "0",
+        "fourth256": "1025498654878698679981797702"
+      },
+      "integer_vector_sha256": "880203bf19d0725f01bc92bd31b89cf0b3d869d8feff99a3ea7f9808c2edb05c",
+      "calculation": {
+        "old_dimension": 62373,
+        "new_dimension": 1313756,
+        "dimension": 1376129,
+        "nnz": 16326897,
+        "included_raw": 20019201,
+        "removed_raw": 0,
+        "energy0": 384.8355195363171,
+        "energy": 384.8346849474707,
+        "change": -0.0008345888464305062,
+        "solver_residual": 3.584110064505323e-11,
+        "iterations": 14,
+        "initial_residual_squared_captured": 0.28459104064194196,
+        "hermiticity_error": 0.0,
+        "parent_overlap_squared": 0.9999973944413022,
+        "third_weight": 2.545558691113962e-06,
+        "integer_vector_error": 3.623681903651868e-11,
+        "integer_projected_residual": 1.2277081146035987e-08,
+        "restart": {
+          "lowest_restart_energy": 384.8346849474712,
+          "absolute_overlap": 0.9999999999998623,
+          "restart_residual": 2.1201971278170383e-11
+        }
+      },
+      "two_step_probe": {
+        "overlap_squared": 0.9994566146831666,
+        "overlap_squared_exact": "96042797564156054177860614054320971469193032641/96095014183884473881683582690577235004837728563",
+        "source": "round62 integer phi_2 with the indicated probe",
+        "window_halfwidth": 2,
+        "window_weight_lower": 0.97663146,
+        "eigenvalue_interval_outward": [
+          384.57503536,
+          385.09433453
+        ]
+      },
+      "relative_to_same_stage_Gamma": 51.64243472681591
+    },
+    "cross": {
+      "method": "Ritz",
+      "channel": "cross",
+      "momenta": [
+        "R",
+        "Kstar"
+      ],
+      "energy": 440.856322546113,
+      "energy_exact": "292676267266294637528959077759/663881297144561360588829127",
+      "full_residual": 1.2652302616140116,
+      "full_residual_squared_exact": "22577195187170475587703067528021803878837976039101017449/14103628054347052036751715714034205349125925785714628128",
+      "relative_reduction": -0.41145389426142676,
+      "original_energy": 440.8673699635346,
+      "original_full_residual": 0.8964021189484693,
+      "dimension": 1314704,
+      "included_raw_per_center": 20018145,
+      "excluded_raw": 1056,
+      "residual_components": {
+        "included": 1.1689252974321274e-08,
+        "omitted_third": 0.9494207073343469,
+        "fourth": 0.8363061254042138,
+        "omitted_third_fraction": 0.5630905744844217,
+        "fourth_fraction": 0.4369094255155782
+      },
+      "moments": {
+        "norm": "1327762594289122721177658254",
+        "first16": "9365640552521428400926690488288",
+        "included_second256": "66062429636373486534313926848098512",
+        "missed_third256": "306392283537848979457954438512",
+        "signed_center_subtraction256": "20634923107668027254112",
+        "fourth256": "237733809858042378772883110416"
+      },
+      "integer_vector_sha256": "be0123fee58c806f6680dcb57022886f704126d8748db89015d5688a85080bec",
+      "calculation": {
+        "old_dimension": 61932,
+        "new_dimension": 1252772,
+        "dimension": 1314704,
+        "nnz": 15766540,
+        "included_raw": 20018145,
+        "removed_raw": 1056,
+        "energy0": 440.8673699635358,
+        "energy": 440.85632254611414,
+        "change": -0.011047417421650607,
+        "solver_residual": 1.1943185540472082e-10,
+        "iterations": 69,
+        "initial_residual_squared_captured": 0.6662634643202556,
+        "hermiticity_error": 0.0,
+        "parent_overlap_squared": 0.9778180658734252,
+        "third_weight": 0.0013714762688925774,
+        "integer_vector_error": 3.5443323113038174e-11,
+        "integer_projected_residual": 1.1689254083695122e-08,
+        "restart": {
+          "lowest_restart_energy": 440.8563225461135,
+          "absolute_overlap": 0.9999999999995893,
+          "restart_residual": 7.323853538245591e-11
+        }
+      },
+      "two_step_probe": {
+        "overlap_squared": 0.9613412477527938,
+        "overlap_squared_exact": "1543956687771724561266525908004752573047279294681/1606044358734047252618421784529183315163113382688",
+        "source": "round62 integer phi_2 with the indicated probe",
+        "window_halfwidth": 2,
+        "window_weight_lower": 0.40318071,
+        "eigenvalue_interval_outward": [
+          439.56590344,
+          442.14674165
+        ]
+      },
+      "relative_to_same_stage_Gamma": 107.66407232545865
+    },
+    "cross_damped": {
+      "method": "damped",
+      "channel": "cross",
+      "momenta": [
+        "R",
+        "Kstar"
+      ],
+      "energy": 440.8644109440743,
+      "energy_exact": "43687852824436591727291327589/99095893748562525488118044",
+      "full_residual": 0.3990291248046091,
+      "full_residual_squared_exact": "162612470697718255005617380166894277660365000012888355/1021279600413944915628675114370939867836788187352137344",
+      "relative_reduction": 0.55485477290851,
+      "original_energy": 440.8673699635346,
+      "original_full_residual": 0.8964021189484693,
+      "dimension": 1314704,
+      "included_raw_per_center": 20018145,
+      "excluded_raw": 1056,
+      "residual_components": {
+        "included": 0.0912013887688758,
+        "omitted_third": 0.3709119277546889,
+        "fourth": 0.11545947764588733,
+        "omitted_third_fraction": 0.8640371342983563,
+        "fourth_fraction": 0.08372400316546852
+      },
+      "moments": {
+        "norm": "1288246618731312831345534572",
+        "first16": "9087073387482811079276596138512",
+        "included_second256": "64098678841952445406849933745607744",
+        "missed_third256": "45371252375194441605873333048",
+        "signed_center_subtraction256": "20008506781324655198208",
+        "fourth256": "4396409658219699330460618608"
+      },
+      "integer_vector_sha256": "5c47b0106b80ec8be151f72c4ddf3625f893829923a8a16ff539c44495ea3e2c",
+      "calculation": {
+        "parent": "cross2.selected.iw",
+        "core_scale": 512,
+        "energy_center_times_16": 7054,
+        "damping_squared_times_256": 94464,
+        "new_dimension": 1252772,
+        "nonzero_new_coefficients": 1252772,
+        "dimension": 1314704
+      },
+      "two_step_probe": {
+        "overlap_squared": 0.9904972346715633,
+        "overlap_squared_exact": "24116229679044003472250077094504336021901021184/24347599200557737720110856126367495918972029381",
+        "source": "round62 integer phi_2 with the indicated probe",
+        "window_halfwidth": 2,
+        "window_weight_lower": 0.91351309,
+        "eigenvalue_interval_outward": [
+          440.46347225,
+          441.26534963
+        ]
+      },
+      "relative_to_same_stage_Gamma": 107.67216072341992
+    }
+  },
+  "global_ground_lower_exact": "11057155202296/34754197755",
+  "global_ground_upper_exact": "13206609614527269417831730059/39636605010414496576424704"
+}

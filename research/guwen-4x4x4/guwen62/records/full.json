@@ -1,0 +1,59 @@
+{
+  "direct_raw_rows_checked": 1382,
+  "states": {
+    "ground1.selected": {
+      "norm_squared": 1.0000000000000002,
+      "internal_norm": 5.642491024320008e-14,
+      "anchored_outside_squared": 15.539007465466288,
+      "cross_orientation_inner": 0,
+      "shared_raw_targets_per_pair": 0,
+      "polarized_outside_norm": 3.941954777197005,
+      "full_residual": 3.941954777197005
+    },
+    "plus1.selected": {
+      "norm_squared": 1.0000000000000013,
+      "internal_norm": 4.981387425823636e-13,
+      "anchored_outside_squared": 16.727830235022637,
+      "cross_orientation_inner": 0,
+      "shared_raw_targets_per_pair": 0,
+      "polarized_outside_norm": 4.089967021263452,
+      "full_residual": 4.089967021263452
+    },
+    "cross1.selected": {
+      "norm_squared": 1.0000000000000004,
+      "internal_norm": 2.428298147671405e-13,
+      "anchored_outside_squared": 20.544053939647036,
+      "cross_orientation_inner": 0,
+      "shared_raw_targets_per_pair": 0,
+      "polarized_outside_norm": 4.532554902000309,
+      "full_residual": 4.532554902000309
+    },
+    "ground2.selected": {
+      "norm_squared": 1.0000000000000007,
+      "internal_norm": 1.430461850059294e-13,
+      "anchored_outside_squared": 0.29738649730157096,
+      "cross_orientation_inner": 0,
+      "shared_raw_targets_per_pair": 0,
+      "polarized_outside_norm": 0.5453315480527153,
+      "full_residual": 0.5453315480527153
+    },
+    "plus2.selected": {
+      "norm_squared": 1.000000000000002,
+      "internal_norm": 1.1991898634925652e-12,
+      "anchored_outside_squared": 0.34789696344337145,
+      "cross_orientation_inner": 0,
+      "shared_raw_targets_per_pair": 0,
+      "polarized_outside_norm": 0.5898279100240776,
+      "full_residual": 0.5898279100240776
+    },
+    "cross2.selected": {
+      "norm_squared": 1.0000000000000002,
+      "internal_norm": 6.346087161714643e-13,
+      "anchored_outside_squared": 0.8035368195265099,
+      "cross_orientation_inner": 6.067120420427913e-08,
+      "shared_raw_targets_per_pair": 40,
+      "polarized_outside_norm": 0.8964021189484693,
+      "full_residual": 0.8964021189484693
+    }
+  }
+}
